@@ -25,7 +25,7 @@ cd from-zero-to-reasoner/week1
 pip install torch gymnasium matplotlib
 ```
 
-CartPole comes with `gymnasium`, and this week runs fine on a CPU.
+In Colab, put `!` before `git` and `pip`, and use `%cd` instead of `cd`. CartPole comes with `gymnasium`, and this week runs fine on a CPU.
 
 ## Run
 
@@ -56,7 +56,7 @@ The `TODO`s in the script walk you through it:
 1. Make `run_episode` also return the states it visited.
 2. Add a small value network V(s) with its own optimiser.
 3. Use `returns - V(s)` as the advantage, and train V(s) on the returns with an MSE loss.
-4. Run with and without the baseline on 3 seeds each (0, 1, 2) and plot all six curves in one figure.
+4. Run with and without the baseline on 3 seeds each (0, 1, 2) and plot all six curves in one figure. Each run overwrites `cartpole_curve.png`, so you may save each run's episode lengths (e.g. `np.save`) and plot them together.
 
 ## Submit
 
