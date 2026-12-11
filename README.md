@@ -2,8 +2,7 @@
 
 Teach a small language model to reason using reinforcement learning, on free Colab or Kaggle GPUs.
 
-WiDS 6.0 · Analytics Club, IIT Bombay · 6 weeks · about 8-10 hours a week
-Mentor: Shreyansh Tripathi ([@Shrey-tri-coder](https://github.com/Shrey-tri-coder))
+WiDS 6.0 · Analytics Club, IIT Bombay · 6 weeks · about 8-10 hours a week · Mentor: Shreyansh Tripathi ([@Shrey-tri-coder](https://github.com/Shrey-tri-coder))
 
 ## What's this about
 
@@ -13,7 +12,7 @@ Here you may do the same thing yourself. You start from policy gradients, write 
 
 ## How it works
 
-1. **Fork this repo** and work in your fork. You may keep it public.
+1. **Fork this repo** and work in your fork. Keep it public so your work can be checked.
 2. A new `weekN/` folder shows up each week with things to read, something to run, and a few tasks. You may press **Sync fork** to pull it in.
 3. When you're done, you may push to your fork and add that week's tag (see [Submitting](#submitting)).
 4. Deadlines are every **Sunday, end of day**. Week 1 is due **20 Dec**.
@@ -40,7 +39,17 @@ git push origin week1
 
 No terminal? On your fork go to **Releases → Draft a new release**, type the tag, and publish.
 
+Pushed more after tagging? You may move the tag: `git tag -f week1 && git push -f origin week1`.
+
 A day or two late is fine. Please keep tokens and model weights out of git (model weights go to Hugging Face).
+
+## Free GPUs
+
+Weeks 1-3 run fine on a CPU or free Colab. From week 4 you'll want a GPU:
+
+- **Kaggle** gives roughly 30 free GPU hours a week once you verify your phone number. Good for long runs.
+- **Colab** gives a free T4 with a daily limit that varies. Good for short tests.
+- The T4 has no bf16, so use fp16. Try every change on a tiny run (a few steps) before a long one, save checkpoints to Drive or Kaggle output, and stop idle sessions so you don't burn hours.
 
 ## Picking a task
 
