@@ -1,12 +1,12 @@
 """
 Week 1 starter: REINFORCE on CartPole-v1 (WiDS 6.0, From Zero to Reasoner)
 
-Run:   pip install torch gymnasium matplotlib
+Try:   pip install torch gymnasium matplotlib
        python reinforce_cartpole.py              # vanilla REINFORCE
-       python reinforce_cartpole.py --baseline   # after you finish the TODOs
+       python reinforce_cartpole.py --baseline   # once you've finished the TODOs
 
-What works already: a policy network, episode collection, discounted returns
-and a vanilla REINFORCE update. Your tasks are marked TODO.
+Already working: a policy network, episode collection, discounted returns and
+a vanilla REINFORCE update. The TODOs are yours to fill in.
 """
 import argparse
 

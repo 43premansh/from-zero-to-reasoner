@@ -1,54 +1,43 @@
-# Week 1: Reinforcement learning foundations
+# Week 1: RL foundations
 
-**Goal:** understand why the policy gradient works, and train your first agent with it.
-**Time:** 8–10 hours. **Tag:** `week1` · **Weight:** 5%
+Goal: get why the policy gradient works, then train your first agent with it.
+About 8-10 hours. Due **Sunday 20 Dec, end of day**. Tag: `week1`.
 
-## 1. Study (in this order)
+## Read
 
-1. **OpenAI Spinning Up, Parts 1–3** (~2 h): what RL is, key concepts, and the simplest policy gradient.
-   https://spinningup.openai.com/en/latest/spinningup/rl_intro.html
-2. **Lilian Weng, "Policy Gradient Algorithms"** (~1 h): read up to and including REINFORCE and actor-critic.
-   https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
-3. **Sutton & Barto, Chapter 13** (~1.5 h): free online; sections 13.1–13.4 are enough.
-   http://incompleteideas.net/book/the-book-2nd.html
-4. **David Silver's RL course, Lecture 7** (optional, if you prefer video).
-   https://www.davidsilver.uk/teaching/
-5. **New to PyTorch?** Do the 60-minute blitz first.
-   https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html
+You may go through these in order:
 
-By the end of the week you should be able to explain:
+1. [OpenAI Spinning Up, Parts 1-3](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html) (~2 h): what RL is, key concepts, the simplest policy gradient
+2. [Lilian Weng, Policy Gradient Algorithms](https://lilianweng.github.io/posts/2018-04-08-policy-gradient/) (~1 h): up to REINFORCE and actor-critic is enough
+3. [Sutton & Barto, chapter 13](http://incompleteideas.net/book/the-book-2nd.html) (~1.5 h): sections 13.1-13.4
+4. [David Silver, lecture 7](https://www.davidsilver.uk/teaching/): if you'd rather watch than read
+5. New to PyTorch? The [60-minute blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) helps
 
-- MDPs, returns and discounting
-- The policy gradient theorem and the log-derivative trick
-- Why REINFORCE has high variance, and why subtracting a baseline keeps the gradient unbiased but lowers variance
-- The advantage function A(s, a) = Q(s, a) − V(s)
+By the end you may be able to explain returns and discounting, the log-derivative trick, why REINFORCE is noisy, and why subtracting a baseline lowers the noise without adding bias.
 
-## 2. Setup: what to download, and from where
+## Set up
 
-1. **Fork this repo** (button at the top right of the [main repo](https://github.com/Shrey-tri-coder/from-zero-to-reasoner)), then get your fork:
-   - **Locally:** `git clone https://github.com/<your-username>/from-zero-to-reasoner`
-   - **In Colab:** in a cell, run `!git clone https://github.com/<your-username>/from-zero-to-reasoner` then `%cd from-zero-to-reasoner/week1`
-2. **Install the packages** (from PyPI; Colab already has `torch` and `matplotlib`):
-   ```
-   pip install torch gymnasium matplotlib
-   ```
-   CartPole comes with `gymnasium`, so there is nothing else to download. This week runs on a CPU; no GPU is needed.
-
-## 3. Run
-
-From inside `week1/`:
+Fork the repo, then clone your fork (on your laptop or in Colab):
 
 ```
-python reinforce_cartpole.py                 # vanilla REINFORCE, seed 0
-python reinforce_cartpole.py --seed 1        # another seed
-python reinforce_cartpole.py --baseline      # works only after you finish the TODOs
+git clone https://github.com/<your-username>/from-zero-to-reasoner
+cd from-zero-to-reasoner/week1
+pip install torch gymnasium matplotlib
 ```
 
-Flags: `--episodes` (default 500), `--gamma` (0.99), `--lr` (0.01), `--seed` (0), `--baseline`.
+CartPole comes with `gymnasium`, and this week runs fine on a CPU.
 
-## 4. Expected output
+## Run
 
-Vanilla REINFORCE prints the mean episode length every 50 episodes and saves `cartpole_curve.png` in the folder you ran it from. It takes under a minute on a laptop CPU. A run with seed 0 looked like this:
+```
+python reinforce_cartpole.py                # vanilla REINFORCE
+python reinforce_cartpole.py --seed 1       # another seed
+python reinforce_cartpole.py --baseline     # works once you finish the TODOs
+```
+
+You may also play with `--episodes`, `--gamma` and `--lr`.
+
+It takes under a minute and saves `cartpole_curve.png`. With seed 0 it looked like this, though your numbers will differ a bit. The climb is what matters:
 
 ```
 episode   50  mean length (last 50):   27.4
@@ -56,28 +45,31 @@ episode  100  mean length (last 50):   89.4
 ...
 episode  400  mean length (last 50):  500.0
 episode  500  mean length (last 50):  500.0
-saved cartpole_curve.png
 ```
 
-500 is the maximum (the pole stayed up for the whole episode). Your exact numbers will differ with the seed and your machine; what matters is the climb. `--baseline` raises `NotImplementedError` until you finish the TODOs.
+500 is the max: the pole stayed up the whole episode.
 
-## 5. Your tasks (marked `TODO` in the file)
+## Your tasks
 
-1. Make `run_episode` also return the visited states.
+The `TODO`s in the script walk you through it:
+
+1. Make `run_episode` also return the states it visited.
 2. Add a small value network V(s) with its own optimiser.
-3. Use `returns − V(s_t)` as the advantage, and fit V(s) to the returns with an MSE loss.
-4. Run both versions with 3 seeds each (0, 1, 2) and plot all six learning curves on one figure.
+3. Use `returns - V(s)` as the advantage, and train V(s) on the returns with an MSE loss.
+4. Run with and without the baseline on 3 seeds each (0, 1, 2) and plot all six curves in one figure.
 
-## 6. Submit
+## Submit
 
-Push these files to your fork, then add the tag `week1` ([how to tag](../README.md#submitting)):
+You may push these to your fork and add the tag `week1`:
 
-- `week1/reinforce_cartpole.py`: with the TODOs finished, so `--baseline` runs
-- `week1/baseline_vs_vanilla.png`: the six-curve figure from task 4
-- `week1/NOTE.md`: half a page. Did the baseline speed up learning or reduce the spread across seeds? Why should it, mathematically?
+- `week1/reinforce_cartpole.py`: with the TODOs done, so `--baseline` runs
+- `week1/baseline_vs_vanilla.png`: the six curves
+- `week1/NOTE.md`: half a page. Did the baseline help, either in speed or in how much the seeds disagree? Why should it, mathematically?
 
-## 7. Checkpoint questions (discussed at the weekly sync)
+How to tag is in the [main README](../README.md#submitting).
+
+## Think about
 
 - Why do we multiply log π(a|s) by the return, and not π(a|s) itself?
-- What happens to learning if you remove the return normalisation in the starter code?
-- In Week 3, GRPO uses the *mean reward of a group of samples* as its baseline. How is that related to what you built this week?
+- What happens if you remove the return normalisation in the starter code?
+- In week 3, GRPO uses the average reward of a group of samples as its baseline. How is that related to what you build this week?
