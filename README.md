@@ -1,167 +1,89 @@
 # From Zero to Reasoner
 
-**Teaching small language models to think with reinforcement learning**
-WiDS 6.0 · Analytics Club, IIT Bombay · Guided project · 6 weeks · 8–10 h/week
+Teach a small language model to reason using reinforcement learning, on free Colab or Kaggle GPUs.
+
+WiDS 6.0 · Analytics Club, IIT Bombay · 6 weeks · about 8-10 hours a week
 Mentor: Shreyansh Tripathi ([@Shrey-tri-coder](https://github.com/Shrey-tri-coder))
 
-> **At a glance**
-> - **Each week:** study the resources in that week's folder, do its task, push to your fork, add the tag.
-> - **Submit:** fork this repo → work in your fork → push → tag `week1` · `week2` · `midterm` · `week4` · `week5` · `endterm`. Collected 1–2 days after each deadline. [How to tag](#submitting)
-> - **Grading:** weekly items 30% (5 + 5 + 10 + 5 + 5) · final code 45% · final report 25%. Complete with ≥60% + a model that beats its base. [Details](GRADING.md)
-> - **Final deliverable:** a reproducible `final/` folder (task, tests, your own GRPO + variant, train, eval, results), your model on Hugging Face, and a 4-page `report.pdf`. No presentations or videos.
+## What's this about
 
-In early 2025, DeepSeek-R1 showed that a language model can learn to reason (plan, check its own work, backtrack) through reinforcement learning alone, rewarded only for reaching the right final answer. Open replications such as TinyZero reproduced this "aha moment" on models small enough to train on a single GPU.
+In early 2025, DeepSeek-R1 showed that a model can learn to plan, check its own work and backtrack, just by being rewarded for correct final answers. People then reproduced this on models small enough for one GPU.
 
-In this project you implement that recipe yourself. You go from policy gradients to GRPO, written from scratch, and use it to train a sub-1B open model (Qwen2.5-0.5B-Instruct) on a task of your choice, on free Colab or Kaggle GPUs.
+Here you may do the same thing yourself. You start from policy gradients, write GRPO from scratch, and use it to train Qwen2.5-0.5B-Instruct on a reasoning task you pick. The question you're answering along the way: can a model under 1B parameters learn a task it initially fails, using only an automatic checker as feedback?
 
-## The question each mentee answers
+## How it works
 
-> Can a language model under 1B parameters learn to solve a reasoning task it initially fails, using only RL against an automatic checker and free-tier compute? Does what it learns transfer to harder problems it never saw?
+1. **Fork this repo** and work in your fork. You may keep it public.
+2. A new `weekN/` folder shows up each week with things to read, something to run, and a few tasks. You may press **Sync fork** to pull it in.
+3. When you're done, you may push to your fork and add that week's tag (see [Submitting](#submitting)).
+4. Deadlines are every **Sunday, end of day**. Week 1 is due **20 Dec**.
 
-Your final report presents four exhibits:
+| Week | You may work on | Tag |
+| --- | --- | --- |
+| 1 | REINFORCE on CartPole, with and without a baseline | `week1` |
+| 2 | Language models as policies; pick your task | `week2` |
+| 3 | GRPO from scratch on a toy task (midterm) | `midterm` |
+| 4 | Your own task and reward; first training run | `week4` |
+| 5 | Make it work, ablations, hunt for reward hacks | `week5` |
+| 6 | Evaluate, push your model to Hugging Face, write the report (endterm) | `endterm` |
 
-1. A reward/accuracy curve that starts near zero and climbs
-2. One annotated reasoning trace where the model catches and fixes its own mistake
-3. A held-out scorecard: base 0.5B vs. trained 0.5B vs. a larger base model (1.5B/3B)
-4. One reward hack found in your own run, and the fix
+No presentations or videos. It's code, results and a short report.
 
-Together, the cohort finds out which kinds of reasoning a 0.5B model can learn from RL alone, and which it cannot.
+## Submitting
 
-## Plan
+Each week's folder says what to include. To submit, push to your fork and add the tag:
 
-| Week | Theme | Build | Deliverable | Tag | Weight |
-| --- | --- | --- | --- | --- | --- |
-| 1 | RL foundations | REINFORCE on CartPole (PyTorch + Gymnasium) | Learning curves + note on baselines | `week1` | 5% |
-| 2 | LMs as policies | Per-token log-probs and base accuracy for Qwen2.5-0.5B on 3 candidate tasks | **Checkpoint 1:** baseline scorecard + chosen task | `week2` | 5% |
-| 3 | GRPO from scratch | ~200-line GRPO loop in plain PyTorch on a toy task (model ≤0.5B, short outputs) | **Midterm:** rising reward curve + `NOTES.md` explaining your loss | `midterm` | 10% |
-| 4 | Your task, your reward | `final/task.py` (generator + checker); first run with TRL GRPOTrainer / Unsloth + LoRA | **Checkpoint 2:** first run on your own task | `week4` | 5% |
-| 5 | Make it work, then break it | `final/train.py`, checker tests, your GRPO variant, ablations, hunt for reward hacks | Ablation table + one hack and its fix | `week5` | 5% |
-| 6 | Breakthrough | Held-out and harder-level evaluation; push your model to Hugging Face | **Endterm:** complete `final/` folder + `report.pdf` | `endterm` | 70% |
+```
+git tag week1
+git push origin week1
+```
 
-There are no presentations or videos. Everything is graded from what you submit: code, results and a report.
+No terminal? On your fork go to **Releases → Draft a new release**, type the tag, and publish.
 
-Materials are released week by week: [Week 1 is here](week1/).
+A day or two late is fine. Please keep tokens and model weights out of git (model weights go to Hugging Face).
 
-### Every week folder has the same sections
+## Picking a task
 
-1. **Study:** readings and videos, in order, with time estimates
-2. **Setup:** what to download or install, and from where
-3. **Run:** the exact commands, in Colab, Kaggle or locally
-4. **Expected output:** what you should see if it works
-5. **Your tasks:** what to change or build
-6. **Submit:** the exact files to push and the tag to add
-7. **Checkpoint questions:** discussed at the weekly sync
+Any task works if it has a problem generator, an automatic checker, a difficulty knob, and the base model solves roughly 5-60% of the easiest level. (If every sample in a group gets the same reward, there's nothing to learn from.)
 
-### What each submission must contain
+Some ideas: Countdown, Sudoku, multi-digit multiplication, text-to-SQL, regex from examples, chess mate-in-1, knights-and-knaves puzzles, calendar reasoning, unit-conversion word problems. Or bring your own.
 
-The file names are fixed so submissions can be checked automatically.
-
-| Tag | Required files in your fork |
-| --- | --- |
-| `week1` | `week1/reinforce_cartpole.py` (baseline finished), `week1/NOTE.md`, `week1/baseline_vs_vanilla.png` |
-| `week2` | `week2/RESULTS.md` (base accuracy on 3 tasks + your chosen task), your notebook or script in `week2/` |
-| `midterm` | `week3/` GRPO code (`.py` or `.ipynb`), `week3/reward_curve.png`, `week3/NOTES.md` |
-| `week4` | `final/task.py`, `final/week4_reward_curve.png` |
-| `week5` | `final/train.py`, `final/configs/*.yaml`, `final/tests/test_reward.py`, `final/grpo_scratch/`, `final/ABLATIONS.md` |
-| `endterm` | everything in `week5`, plus `final/eval.py`, `final/results/`, `final/README.md` (with your Hugging Face model link), `final/requirements.txt`, `final/report.pdf` |
-
-## Task menu
-
-Any task works if it has a problem generator, an automatic checker, a difficulty knob, and a base-model success rate of roughly 5–60% at the easiest level. (If every sample in a GRPO group gets the same reward, the advantage is zero and nothing is learned.)
-
-Countdown arithmetic · Sudoku · multi-digit multiplication · Text-to-SQL on SQLite · regex from examples · chess mate-in-1/2 · knights-and-knaves logic · calendar reasoning · unit-conversion word problems · bring your own (approved at Checkpoint 1)
-
-Every task implements the same interface so results are comparable on the cohort leaderboard:
+Whatever you pick, you may use this shape so results are easy to compare:
 
 ```python
-def generate(level: int, n: int) -> list[dict]:   # problems with answers
+def generate(level: int, n: int) -> list[dict]:       # problems with answers
     ...
 def reward(problem: dict, completion: str) -> float:  # score in [0, 1]
     ...
 ```
 
-## How the project runs
+## What you end up with
 
-### Setup (Week 1)
+By the endterm, your fork may have a `final/` folder with:
 
-1. Create free accounts: Google (Colab), Kaggle (verify your phone number to get GPU access), GitHub and [Hugging Face](https://huggingface.co).
-2. **Fork this repo** and do all your work in your fork. Your fork stays public.
-3. Fill in the registration form **once** (link in the WhatsApp group): name, roll number, GitHub username, fork link.
+- `task.py` and `tests/`: your generator and checker (at least 3 difficulty levels), plus tests that catch reward hacks
+- `grpo_scratch/`: your own GRPO, plus one variant (Dr. GRPO, DAPO clip-higher, or a curriculum)
+- `train.py`, `configs/`: the main training run (TRL or Unsloth + LoRA)
+- `eval.py`, `results/`: scores for base vs. trained, including harder levels
+- `ABLATIONS.md`: what you changed, one thing at a time, and what happened
+- `README.md`, `requirements.txt`: how to reproduce your numbers, and a link to your model
+- `report.pdf`: 4 pages with a reward curve, one reasoning trace where the model fixes its own mistake, the scorecard, and one reward hack you found and how you fixed it
 
-No local GPU is needed. Use Colab for short runs and Kaggle for long ones.
+Your trained model goes on Hugging Face as a public repo. We're collecting them here: https://huggingface.co/collections/shrey-blud/wids-60-from-zero-to-reasoner
 
-Libraries: Python 3.10+, `torch`, `gymnasium` (Weeks 1–3); `transformers`, `trl` or `unsloth`, `peft` (Weeks 4–6).
+## Grading, in short
 
-### Where your work goes
+Weeks 1 to 5 count for 30% (5 + 5 + 10 + 5 + 5), the final code for 45% and the report for 25%. You complete the project with 60% or more, a working GRPO loop of your own, and a model that beats its base on held-out problems. If your task honestly doesn't improve, that's still a finding: write down at least two fixes you tried and you can still complete.
 
-```
-README.md, GRADING.md, tools/  <- the mentor's files: do not edit
-week1/ ... week5/               <- starter files + your weekly work
-final/                          <- create this yourself: all endterm work
-  task.py  tests/  grpo_scratch/  train.py  configs/
-  eval.py  results/  ABLATIONS.md  README.md  requirements.txt  report.pdf
-```
+AI tools are welcome. Just make sure you understand your own GRPO code line by line.
 
-- New material arrives as new week folders. Press **Sync fork** on GitHub to pull it in. Released folders are never edited, so syncing will not conflict with your work.
-- **Never commit tokens or API keys.** Keep your Hugging Face and W&B tokens in Colab or Kaggle Secrets.
-- **Never push model weights to GitHub.** Weights go to Hugging Face only.
-
-### Submitting
-
-At each deadline, push your work and add that week's tag: `week1`, `week2`, `midterm`, `week4`, `week5`, `endterm`.
-
-- With git: `git tag week1 && git push origin week1`
-- In the browser: on your fork, go to **Releases → Draft a new release**, type the tag name, and click **Publish release**.
-
-Check your submission yourself before the deadline: `python tools/check_submissions.py --tag week1 --fork <your fork URL>` lists anything missing. The mentor collects every fork at its tag within 1–2 days after the deadline. Anything pushed after collection is not graded. If you forget a tag, your latest `main` branch is taken instead, once only.
-
-### Final deliverable (`endterm`)
-
-Code (45%), all in `final/`:
-
-- `task.py`: `generate(level, n)` and `reward(problem, completion)`, with at least 3 difficulty levels
-- `tests/test_reward.py`: at least 10 cases, including known hacks that must score 0
-- `grpo_scratch/`: your own GRPO trainer plus **one variant you implement** (Dr. GRPO loss, DAPO clip-higher, or a curriculum), compared at small scale
-- `train.py --config configs/main.yaml`: main training with TRL or Unsloth + LoRA (fp16), fixed seed, checkpoints saved to Drive
-- `eval.py --n N`: reproduces your scorecard on held-out and harder levels
-- `results/`: your evaluation outputs (every problem, completion, reward and score)
-- `ABLATIONS.md`: your ablation table (one change at a time)
-- `README.md`: exact commands to reproduce your numbers and your Hugging Face model link
-- `requirements.txt`: the packages and versions you used
-
-Report (25%): `final/report.pdf`, 4 pages, with the four exhibits above plus your ablations and honest limitations.
-
-Your trained model goes on Hugging Face as a public repo, e.g. `<username>/<task>-reasoner-0.5b`. Qwen2.5-3B is used for evaluation only; do not fine-tune or republish it.
-
-### Grading
-
-| Component | Weight |
-| --- | --- |
-| Week 1 task | 5% |
-| Checkpoint 1 (Week 2) | 5% |
-| Midterm (Week 3) | 10% |
-| Checkpoint 2 (Week 4) | 5% |
-| Week 5 task | 5% |
-| Final code | 45% |
-| Final report | 25% |
-
-To complete the project you need **at least 60% overall** and the minimum result: your GRPO-from-scratch loop works, and your trained model beats its base model on held-out problems. If your task genuinely does not improve, you still complete if you document at least two fixes you tried (for example a lower difficulty level or a short SFT warm-up) and meet every final-code requirement. A plateau is a real finding.
-
-See [GRADING.md](GRADING.md) for exactly what is checked.
-
-### Leaderboard
-
-After all final submissions are in, the mentor builds a cohort leaderboard from your verified `results/`: gain over base, whether your model beats the larger base model, and transfer to harder levels. It is for our shared findings and does not affect grades. All models are collected here: https://huggingface.co/collections/shrey-blud/wids-60-from-zero-to-reasoner
-
-### Using AI tools
-
-You are welcome to use any LLM or agentic coding tool. Put a paper in its context and ask it for intuitive explanations and questions. But you must understand your own GRPO code line by line: that is what `NOTES.md` in Week 3 checks.
-
-## Core reading
+## Reading list
 
 - [OpenAI Spinning Up](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html): policy gradients
-- [DeepSeekMath](https://huggingface.co/papers/2402.03300): introduces GRPO
+- [DeepSeekMath](https://huggingface.co/papers/2402.03300): where GRPO comes from
 - [DeepSeek-R1](https://huggingface.co/papers/2501.12948): the R1-Zero result
-- [TinyZero](https://github.com/Jiayi-Pan/TinyZero): minimal R1-Zero replication on Countdown
+- [TinyZero](https://github.com/Jiayi-Pan/TinyZero): a small R1-Zero replication on Countdown
 - [TRL GRPO Trainer](https://huggingface.co/docs/trl/main/en/grpo_trainer)
-- [Understanding R1-Zero-Like Training (Dr. GRPO)](https://arxiv.org/abs/2503.20783) and [DAPO](https://arxiv.org/abs/2503.14476): what goes wrong and how to fix it
+- [Dr. GRPO](https://arxiv.org/abs/2503.20783) and [DAPO](https://arxiv.org/abs/2503.14476): what goes wrong in R1-Zero-style training, and fixes
+
+Week 1 is in [`week1/`](week1/).

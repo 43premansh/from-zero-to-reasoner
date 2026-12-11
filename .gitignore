@@ -1,10 +1,10 @@
-# Secrets: never commit tokens or keys
+# keep secrets out of git
 .env
 *.env
 secrets*
 hf_token*
 
-# Model weights and checkpoints go to Hugging Face, not GitHub
+# model weights and checkpoints go to Hugging Face, not GitHub
 checkpoints/
 outputs/
 *.safetensors
@@ -14,7 +14,7 @@ outputs/
 *.ckpt
 *.gguf
 
-# Logs and caches
+# logs and caches
 wandb/
 runs/
 __pycache__/
@@ -22,6 +22,3 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 .cache/
-
-# Snapshots made by tools/check_submissions.py
-submissions/
