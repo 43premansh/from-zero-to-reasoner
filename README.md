@@ -80,9 +80,11 @@ By the endterm, your fork may have a `final/` folder with:
 
 Your trained model goes on Hugging Face as a public repo. We're collecting them here: https://huggingface.co/collections/shrey-blud/wids-60-from-zero-to-reasoner
 
+After the endterm, a `LEADERBOARD.md` gets added here with everyone's results. Week 6 explains the small results file it reads.
+
 ## Grading, in short
 
-Weeks 1 to 5 count for 30% (5 + 5 + 10 + 5 + 5), the final code for 45% and the report for 25%. You complete the project with 60% or more, a working GRPO loop of your own, and a model that beats its base on held-out problems. If your task honestly doesn't improve, that's still a finding: write down at least two fixes you tried and you can still complete.
+Weeks 1 to 5 count for 30% (5 + 5 + 10 + 5 + 5), the final code for 45% and the report for 25%. You complete the project with 60% or more, a working GRPO loop of your own, and a model that beats its base on held-out problems. If your task honestly doesn't improve, that's still a finding: write down at least two fixes you tried, finish the rest of `final/`, and you can still complete.
 
 AI tools are welcome. Just make sure you understand your own GRPO code line by line.
 
@@ -95,4 +97,4 @@ AI tools are welcome. Just make sure you understand your own GRPO code line by l
 - [TRL GRPO Trainer](https://huggingface.co/docs/trl/main/en/grpo_trainer)
 - [Dr. GRPO](https://arxiv.org/abs/2503.20783) and [DAPO](https://arxiv.org/abs/2503.14476): what goes wrong in R1-Zero-style training, and fixes
 
-Week 1 is in [`week1/`](week1/).
+Each week's material lands in its own `weekN/` folder, starting with [`week1/`](week1/).

@@ -7,6 +7,8 @@ hf_token*
 # model weights and checkpoints go to Hugging Face, not GitHub
 checkpoints/
 outputs/
+trainer_output/
+unsloth_compiled_cache/
 *.safetensors
 *.bin
 *.pt
