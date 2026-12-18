@@ -35,19 +35,35 @@ class Policy(nn.Module):
         return torch.distributions.Categorical(logits=self.net(obs))
 
 
+class ValueNet(nn.Module):
+    """Baseline V(s): maps a 4-d state to one number, the expected return from s."""
+
+    def __init__(self, obs_dim=4, hidden=64):
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(obs_dim, hidden), nn.Tanh(),
+            nn.Linear(hidden, 1),
+        )
+
+    def forward(self, obs):
+        return self.net(obs).squeeze(-1)  # [T, 4] -> [T]
+
+
 def run_episode(env, policy):
-    """Plays one episode; returns per-step log-probs and rewards."""
+    """Plays one episode; returns visited states, per-step log-probs and rewards."""
     obs, _ = env.reset()
-    log_probs, rewards = [], []
+    states, log_probs, rewards = [], [], []
     done = False
     while not done:
+        states.append(obs)  # the state the action is chosen in (before env.step)
         dist = policy(torch.as_tensor(obs, dtype=torch.float32))
         action = dist.sample()
         log_probs.append(dist.log_prob(action))
         obs, reward, terminated, truncated, _ = env.step(action.item())
         rewards.append(reward)
         done = terminated or truncated
-    return torch.stack(log_probs), rewards
+    states = torch.as_tensor(np.array(states), dtype=torch.float32)  # [T, 4]
+    return states, torch.stack(log_probs), rewards
 
 
 def discounted_returns(rewards, gamma):
@@ -66,6 +82,9 @@ def main():
     p.add_argument("--lr", type=float, default=1e-2)
     p.add_argument("--baseline", action="store_true")
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--value-lr", type=float, default=1e-2)
+    p.add_argument("--save", action="store_true",
+                   help="save episode lengths to results/<method>_seed<N>.npy")
     args = p.parse_args()
 
     torch.manual_seed(args.seed)
@@ -75,18 +94,26 @@ def main():
     policy = Policy()
     opt = torch.optim.Adam(policy.parameters(), lr=args.lr)
 
-    # TODO 2 (baseline): create a value network V(s) and its own optimiser here.
+    # TODO 2 (baseline): a value network V(s) with its own optimiser.
+    if args.baseline:
+        value = ValueNet()
+        value_opt = torch.optim.Adam(value.parameters(), lr=args.value_lr)
 
     lengths = []
     for ep in range(args.episodes):
-        log_probs, rewards = run_episode(env, policy)
+        states, log_probs, rewards = run_episode(env, policy)
         returns = discounted_returns(rewards, args.gamma)
 
         if args.baseline:
-            # TODO 1: replace this line with advantages = returns - V(s_t).
-            #         You will need run_episode to also return the visited states.
-            # TODO 3: fit V(s) to the returns with an MSE loss each episode.
-            raise NotImplementedError("Finish TODOs 1-3 to enable --baseline")
+            values = value(states)
+            # TODO 1: advantage = how much better this step went than V expected.
+            # detach() so the policy loss does not push gradients into V.
+            advantages = returns - values.detach()
+            # TODO 3: fit V(s) to the observed returns with an MSE loss.
+            value_loss = ((values - returns) ** 2).mean()
+            value_opt.zero_grad()
+            value_loss.backward()
+            value_opt.step()
         else:
             # Normalising returns is a crude baseline; try removing it and compare.
             advantages = (returns - returns.mean()) / (returns.std() + 1e-8)
@@ -100,6 +127,14 @@ def main():
         lengths.append(len(rewards))
         if (ep + 1) % 50 == 0:
             print(f"episode {ep + 1:4d}  mean length (last 50): {np.mean(lengths[-50:]):6.1f}")
+
+    if args.save:
+        import os
+        os.makedirs("results", exist_ok=True)
+        method = "baseline" if args.baseline else "vanilla"
+        path = f"results/{method}_seed{args.seed}.npy"
+        np.save(path, np.array(lengths))
+        print(f"saved {path}")
 
     if plt is not None:
         plt.plot(lengths, alpha=0.4, label="episode length")
