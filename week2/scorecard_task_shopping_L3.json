@@ -1,0 +1,378 @@
+{
+ "task": "task_shopping.py",
+ "level": 3,
+ "n": 50,
+ "k": 4,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "accuracy": 0.06,
+ "mean_reward": 0.06,
+ "groups_all_wrong": 0.76,
+ "groups_all_right": 0.0,
+ "groups_mixed": 0.24,
+ "mean_tokens": 263.745,
+ "truncated": 0.5,
+ "samples": [
+  {
+   "problem": 0,
+   "question": "Asha buys 17 bottles at 46 rupees each and 29 erasers at 34 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 174,
+   "completion": "To solve this problem, let's go through the steps:\n\n1. **Calculate the total cost of the bottles:**\n   - Number of bottles: 17\n   - Price per bottle: 46 rupees\n   - Total cost of bottles: \\(17 \\times 46\\) rupees\n\n2. **Calculate the total cost of the erasers:**\n   - Number of erasers: 29\n   - Price per eraser: 34 rupees\n   - Total cost of erasers: \\(29 \\times 34\\) rupees\n\n3. **Calculate the total bill before discount:**\n   - Total cost of bottles: \\(17 \\times 46\\) rupees\n   - Total cost of erasers: \\(29 \\times 34\\) rupees\n   - Total bill before discount: \\(17 \\times 46 + 29 \\times 34\\) rupees\n\n4. **Calculate the discount:**\n   - Discount rate: 25%\n   - Amount paid after discount: \\(1500 \\times (1 - 0.25)\\) rupees\n\n5. **Calculate the change:**\n   - Amount paid after discount: \\(1500 \\times (1 - 0.25)\\) rupees\n   - Amount paid: Calculated in step 4\n   - Change: Amount paid - Total bill",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 0,
+   "question": "Asha buys 17 bottles at 46 rupees each and 29 erasers at 34 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 174,
+   "completion": "First, let's calculate the total cost of the items Asha bought:\n\n17 bottles at 46 rupees each:\n\\( 17 \\times 46 = 782 \\) rupees\n\n29 erasers at 34 rupees each:\n\\( 29 \\times 34 = 986 \\) rupees\n\nNow, let's add these totals to find the total cost before the discount:\n\\( 782 + 986 = 1768 \\) rupees\n\nSince the shop takes 25% off, we need to calculate this discount and subtract it from the total:\n\n\\( 25\\% \\text{ of } 1768 = 0.25 \\times 1768 = 442 \\) rupees\n\nNow, subtract the discount amount from the total:\n\\( 1768 - 442 = 1326 \\) rupees\n\nNow, let's determine the payback amount:\n\\( 1500 \\text{ rupees} - 1326 \\text{ rupees} = 174 \\text{ rupees} \\)\n\nThe shop, on its own, is charging her 174 rupees. Subtracting the $174 discount, there's no change returned:\n\n<answer>0</answer>",
+   "reward": 0.0,
+   "tokens": 294,
+   "truncated": false
+  },
+  {
+   "problem": 0,
+   "question": "Asha buys 17 bottles at 46 rupees each and 29 erasers at 34 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 174,
+   "completion": "First, let's calculate the total cost of the items Asha bought.\n\nShe bought 17 bottles at 46 rupees each:\n\\[\n17 \\times 46 = 782 \\text{ rupees}\n\\]\n\nShe also bought 29 erasers at 34 rupees each:\n\\[\n29 \\times 34 = 986 \\text{ rupees}\n\\]\n\nSo, the total cost before any discount is:\n\\[\n782 + 986 = 1768 \\text{ rupees}\n\\]\n\nNext, we calculate 25% of the total cost before discount:\n\\[\n1768 \\times 0.25 = 442 \\text{ rupees}\n\\]\n\nSubtracting this from the total cost before discount gives us the total cost after the discount:\n\\[\n1768 - 442 = 1326 \\text{ rupees}\n\\]\n\nNow, she pays with 1500 rupees. The change she gets is:\n\\[\n1500 - 1326 = 174 \\text{ rupees}\n\\]\n\nSo, the amount of change she gets is:\n<answer>174</answer>",
+   "reward": 1.0,
+   "tokens": 272,
+   "truncated": false
+  },
+  {
+   "problem": 0,
+   "question": "Asha buys 17 bottles at 46 rupees each and 29 erasers at 34 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 174,
+   "completion": "To find out how many rupees Asha gets in change, we'll follow these steps:\n\n1. Calculate the total cost of the items Asha bought.\n2. Apply the discount to the total cost.\n3. Subtract the amount of the discount from the original amount Asha paid.\n\n### Step 1: Calculate the total cost of the items\n\n- Cost of bottles: \\( 17 \\text{ bottles} \\times 46 \\text{ rupees per bottle} = 782 \\text{ rupees} \\)\n- Cost of erasers: \\( 29 \\text{ erasers} \\times 34 \\text{ rupees per eraser} = 986 \\text{ rupees} \\)\n- Total cost: \\( 782 \\text{ rupees} + 986 \\text{ rupees} = 1768 \\text{ rupees} \\)\n\n### Step 2: Apply the discount\n\n- The shop takes a 25% discount on the total bill.\n- Amount of discount: \\( 25\\% \\text{ of } 1768 \\text{ rupees} = 0.25 \\times 1768 = 442 \\text{ rupees} \\)\n\n- Total cost after discount: \\( 1768 \\text{ rupees} - 442 \\text{ rupees}",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 14 erasers at 40 rupees each and 28 pens at 28 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 492,
+   "completion": "First, let's calculate the total cost of the items Asha bought:\n\n- Total cost of 14 erasers: 14 erasers * 40 rupees/eraser = 560 rupees\n- Total cost of 28 pens: 28 pens * 28 rupees/pen = 784 rupees\n\nTotal bill before discount: 560 rupees + 784 rupees = 1344 rupees\n\nNow, let's calculate the discount amount:\n\nDiscount = 25% of 1344 rupees\nDiscount = 0.25 * 1344 rupees\nDiscount = 336 rupees\n\nTotal bill after discount: 1344 rupees - 336 rupees\nTotal bill after discount = 908 rupees\n\nFinally, let's calculate the change Asha gets from the amount she paid:\n\nChange = 1500 rupees - 908 rupees\nChange = 592 rupees\n\nSo, Asha gets <answer>592 rupees in change.",
+   "reward": 0.0,
+   "tokens": 243,
+   "truncated": false
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 14 erasers at 40 rupees each and 28 pens at 28 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 492,
+   "completion": "To calculate the change, follow these steps:\n\n1. Calculate the total cost before the discount.\n   - Number of erasers: \\(14 \\times 40 = 560\\) rupees\n   - Number of pens: \\(28 \\times 28 = 784\\) rupees\n   - Total cost before discount: \\(560 + 784 = 1344\\) rupees\n\n2. Calculate the discount amount.\n   - Discount: \\(1344 \\times 0.25 = 336\\) rupees\n\n3. Calculate the total cost after the discount.\n   - Total cost after discount: \\(1344 - 336 = 1008\\) rupees\n\n4. Subtract this total from the amount paid by Asha to get the change.\n   - Amount paid by Asha: \\(1500\\) rupees\n   - Change: \\(1500 - 1008 = 492\\) rupees\n\nTherefore, the final answer is that Asha gets 492 rupees of change.",
+   "reward": 0.0,
+   "tokens": 239,
+   "truncated": false
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 14 erasers at 40 rupees each and 28 pens at 28 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 492,
+   "completion": "First, we find the total cost of the erasers:\n\\[ 14 \\times 40 = 560 \\]\n\nNext, we calculate the total cost of the pens:\n\\[ 28 \\times 28 = 784 \\]\n\nThen, we sum the costs of the erasers and pens:\n\\[ 560 + 784 = 1344 \\]\n\nNow, since she pays with 1500 rupees and the shop takes a 25% discount, she effectively pays 25% of the total cost:\n\\[ 1500 \\times 0.25 = 375 \\]\n\nTo find out how much change she receives, we subtract the discounted total cost from the amount she paid:\n\\[ 1500 - 375 = 1125 \\]\n\nThe final answer is:\n\\[ \\boxed{1125} \\]",
+   "reward": 0.0,
+   "tokens": 199,
+   "truncated": false
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 14 erasers at 40 rupees each and 28 pens at 28 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 492,
+   "completion": "Let's break down the calculations step by step:\n\n1. **Total cost of erasers:**\n   - Asha buys 14 erasers at 40 rupees each.\n   - Total cost = 14 erasers * 40 rupees/eraser = 560 rupees.\n\n2. **Total cost of pens:**\n   - Asha buys 28 pens at 28 rupees each.\n   - Total cost = 28 pens * 28 rupees/pen = 784 rupees.\n\n3. **Total bill before discount:**\n   - Total cost = 560 rupees (erasers) + 784 rupees (pens) = 1344 rupees.\n\n4. **Discount applied:**\n   - The shop offers a 25% discount on the total bill.\n   - Discount amount = 1344 rupees * 25% = 1344 rupees * 0.25 = 336 rupees.\n\n5. **Total bill after discount:**\n   - Total bill = 1344 rupees - 336 rupees = 1008 rupees.\n\n6. **Change given:**\n   - Asha pays with 1500 rupees.\n   - Change = 1500 rupees - 1008 rupees =",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 12 bottles at 16 rupees each and 21 erasers at 56 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 474,
+   "completion": "To determine the final amount Asha has received, we'll perform the following calculations:\n\n1. Calculate the total cost of the bottles before discount.\n2. Calculate the total cost of the erasers before discount.\n3. Sum the two amounts to get the total cost before discount.\n4. Reduce the total cost by 25% (or 0.25) to find the final cost after discount.\n5. Subtract the final cost after discount from the amount Asha paid to find the change received.\n\nLet's start with step 1:\n- Cost of 12 bottles at 16 rupees each: \\(12 \\times 16 = 192\\) rupees.\n- Cost of 21 erasers at 56 rupees each: \\(21 \\times 56 = 1176\\) rupees.\n\nTotal cost before discount:\n\\[192 + 1176 = 1368 \\text{ rupees}.\\]\n\nNow, for step 2:\nThe shop offers 25% off the total bill. First, find 25% of 1368:\n\\[1368 \\times 0.25 = 342 \\text{ rupees}.\\]\n\nNext, subtract the discount from the total cost before discount to get the final cost:\n\\[1368 - 342 = 1026 \\text{",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 12 bottles at 16 rupees each and 21 erasers at 56 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 474,
+   "completion": "First, let's calculate the total cost of the bottles and the total cost of the erasers without the discount.\n\n<cut>\nAmount spent on bottles: 12 * 16 = <<12 * 16=192>>192 rupees\nAmount spent on erasers: 21 * 56 = <<21 * 56=1176>>1176 rupees\n\nNow, let's calculate the total cost before the discount: 192 + 1176 = <<192 + 1176=1368>>1368 rupees\n\nNow, let's calculate the discount amount: 1368 * 25% = <<1368 * 25% = 342>>342 rupees\n\nNext, let's calculate the final total cost after the discount: 1368 - 342 = <<1368 - 342 = 1026>>1026 rupees\n\nNow, let's calculate the change she gets back: 1500 - 1026 = <<1500 - 1026 = 474>>474 rupees\n\nTherefore, she gets 474 rupees of change.\n</cut>",
+   "reward": 0.0,
+   "tokens": 290,
+   "truncated": false
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 12 bottles at 16 rupees each and 21 erasers at 56 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 474,
+   "completion": "Let's solve this problem step by step:\n\n1. **Calculate the total cost of the bottles:**\n   - The shop is selling 12 bottles at 16 rupees each.\n   - Total cost for bottles = 12 * 16 rupees = 192 rupees.\n\n2. **Calculate the total cost of the erasers:**\n   - The shop is selling 21 erasers at 56 rupees each.\n   - Total cost for erasers = 21 * 56 rupees = 1176 rupees.\n\n3. **Calculate the total cost of all items before the discount:**\n   - Total cost = Total cost of bottles + Total cost of erasers = 192 rupees + 1176 rupees = 1368 rupees.\n\n4. **Apply the 25% discount to the total cost:**\n   - The shop is giving a 25% discount on the total bill, which means 75% of the total cost remains.\n   - Discount amount = 75% of 1368 rupees = 0.75 * 1368 rupees = 1024 rupees.\n\n5. **Calculate the final amount Asha pays:**\n   - The total amount she pays = Total cost - Discount = 1368 rupees - 1024 rupees",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 12 bottles at 16 rupees each and 21 erasers at 56 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 474,
+   "completion": "To determine how much change Aisha receives, we need to follow these steps:\n\n1. **Calculate the total cost of the goods before the discount:**\n   - **Bottles:**\n     \\[\n     12 \\text{ bottles} \\times 16 \\text{ rupees/bottle} = 192 \\text{ rupees}\n     \\]\n   - **Erasers:**\n     \\[\n     21 \\text{ erasers} \\times 56 \\text{ rupees/eraser} = 1176 \\text{ rupees}\n     \\]\n   - **Total Cost Before Discount:**\n     \\[\n     192 \\text{ rupees} + 1176 \\text{ rupees} = 1368 \\text{ rupees}\n     \\]\n\n2. **Adjust the total cost for the 25% discount:**\n   - The discount amount is:\n     \\[\n     1368 \\text{ rupees} \\times 25\\% = 1368 \\text{ rupees} \\times 0.25 = 342 \\text{ rupees}\n     \\]\n   - **Total Cost After Discount:** \n     \\[\n     1368 \\text{ rupees} - 342 \\text{ rupees} = 1026 \\text{",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 12 pens at 21 rupees each and 23 pencils at 56 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 268,
+   "completion": "To determine the change Asha receives, follow these steps:\n\n1. **Calculate the total cost of the items:**\n\n   - Cost of 12 pens:\n     \\[\n     12 \\text{ pens} \\times 21 \\text{ rupees/pen} = 252 \\text{ rupees}\n     \\]\n   \n   - Cost of 23 pencils:\n     \\[\n     23 \\text{ pencils} \\times 56 \\text{ rupees/pencil} = 1288 \\text{ rupees}\n     \\]\n   \n   - Total cost:\n     \\[\n     252 \\text{ rupees} + 1288 \\text{ rupees} = 1540 \\text{ rupees}\n     \\]\n\n2. **Calculate the discount amount:**\n\n   - The shop takes a 20% discount on the total bill.\n   - Discount amount:\n     \\[\n     20\\% \\times 1540 \\text{ rupees} = 0.2 \\times 1540 \\text{ rupees} = 308 \\text{ rupees}\n     \\]\n\n3. **Calculate the final amount Asha needs to pay:**\n\n   - Amount paid:\n     \\[\n     1500 \\text{ rupees} - 308 \\text{ rupees} = ",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 12 pens at 21 rupees each and 23 pencils at 56 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 268,
+   "completion": "Let's break this down step by step.\n\n1. Calculate the cost of the pens:\n   - Asha buys 12 pens at 21 rupees each.\n   - Cost of pens = 12 x 21 = 252 rupees.\n\n2. Calculate the cost of the pencils:\n   - Asha buys 23 pencils at 56 rupees each.\n   - Cost of pencils = 23 x 56 = 1288 rupees.\n\n3. Calculate the total cost before discount:\n   - Total before discount = Cost of pens + Cost of pencils\n   - Total before discount = 252 + 1288 = 1540 rupees.\n\n4. Apply the 20% discount:\n   - Discount = 20% of 1540\n   - Discount = 0.20 x 1540 = 308 rupees.\n   - Total after discount = 1540 - 308 = 1232 rupees.\n\n5. Calculate the change Asha gets back:\n   - Cost of shopping = 1500 rupees.\n   - Change = Cost of shopping - Total after discount\n   - Change = 1500 - 1232 = 268 rupees.\n\nTherefore, the final number of rupees Asha gets back is 26",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 12 pens at 21 rupees each and 23 pencils at 56 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 268,
+   "completion": "First, let's calculate the total cost of the pens:\n\n- Number of pens: 12\n- Price per pen: 21 rupees\n\\[\n\\text{Total cost of pens} = 12 \\times 21 = 252 \\text{ rupees}\n\\]\n\nNext, calculate the total cost of the pencils:\n\n- Number of pencils: 23\n- Price per pencil: 56 rupees\n\\[\n\\text{Total cost of pencils} = 23 \\times 56 = 1328 \\text{ rupees}\n\\]\n\nNow, let's find the total cost:\n\n\\[\n\\text{Total cost} = \\text{Total cost of pens} + \\text{Total cost of pencils} = 252 + 1328 = 1580 \\text{ rupees}\n\\]\n\nThe shop takes a 20% discount, so:\n\n- Discount amount: \\( 1580 \\times 0.20 = 316 \\text{ rupees} \\)\n- Discounted total cost: \\( 1580 - 316 = 1264 \\text{ rupees} \\)\n\nFinally, calculate the change she gets:\n\n- Amount paid: \\( 1500 \\text{ rupees} \\)\n- Change: \\( 1500 - 126",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 12 pens at 21 rupees each and 23 pencils at 56 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 268,
+   "completion": "First, let's calculate the total cost without the discount.\n\nThe cost of the pens = 12 pens * 21 rupees/pen = 252 rupees\nThe cost of the pencils = 23 pencils * 56 rupees/pencil = 1328 rupees\n\nTotal cost without discount = 252 rupees + 1328 rupees = 1580 rupees\n\nNow, calculate the discount:\n\nDiscount amount = 1580 rupees * 20% = 316 rupees\n\nTotal cost with discount = 1580 rupees - 316 rupees = 1264 rupees\n\nFinally, calculate the change:\n\nChange = 1500 rupees - 1264 rupees = 236 rupees\n\nSo, the final answer is 236.",
+   "reward": 0.0,
+   "tokens": 193,
+   "truncated": false
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 15 erasers at 58 rupees each and 18 folders at 57 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 78,
+   "completion": "First, let's calculate the total cost of items Asha bought:\n\n15 erasers at 58 rupees each = 15 * 58 = 870 rupees\n\n18 folders at 57 rupees each = 18 * 57 = 1026 rupees\n\nTotal cost = 870 + 1026 = 1896 rupees\n\nThe shop offers a 25% off the total bill. So, we need to calculate 75% of the total bill to find the discounted price:\n\n75% * 1896 = 0.25 * 1896 = 474 rupees\n\nThe cost before the discount was 1896 rupees, so the discounted price is:\n\n1896 - 474 = 1422 rupees\n\nNow, let's calculate the change Asha gets if she pays with 1500 rupees:\n\n1500 - 1422 = 78 rupees\n\nTherefore, the answer is 78.",
+   "reward": 0.0,
+   "tokens": 239,
+   "truncated": false
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 15 erasers at 58 rupees each and 18 folders at 57 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 78,
+   "completion": "First, let's calculate the total cost of the items Asha bought without any discount.\n\n- The total cost of the erasers is \\(15 \\times 58 = 870\\) rupees.\n- The total cost of the folders is \\(18 \\times 57 = 1026\\) rupees.\n\nSo the total cost without discount is \\(870 + 1026 = 1896\\) rupees.\n\nNow, the shop is offering a 25% discount on the total bill. First, let's calculate the discounted amount:\n\n\\[ \\text{Discounted Total} = 1896 \\times (1 - 0.25) = 1896 \\times 0.75 = 1394 \\text{ rupees} \\]\n\nNext, let's calculate the change Asha should get after paying with 1500 rupees:\n\n\\[ \\text{Change} = 1500 - 1394 = 106 \\text{ rupees} \\]\n\nLet's write the final answer.\n\nThere are no changes on the calculation, so no charge is made for change in this case. Let me show it step by step:\n\nThe total cost of the erasers is \\(15 \\times 58 = 870\\) rupees.\nThe total cost of the folders is \\(18 \\times ",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 15 erasers at 58 rupees each and 18 folders at 57 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 78,
+   "completion": "First, let's calculate the total cost of the items Asha bought:\n\n- Cost of 15 erasers: \\( 15 \\times 58 \\) rupees\n- Cost of 18 folders: \\( 18 \\times 57 \\) rupees\n\nNext, we calculate the total bill before the discount:\n\n\\[ \\text{Total bill} = (15 \\times 58 + 18 \\times 57) \\text{ rupees} \\]\n\nThen, we take 25% off the total bill:\n\n\\[ \\text{Discount} = \\text{Total bill} \\times 0.25 \\]\n\nFinally, we subtract the discount from the total bill to get the change Asha gets back:\n\n\\[ \\text{Change} = \\text{Total bill} - \\text{Discount} \\]\n\nLet's calculate step by step:\n\n1. Calculate the total cost of erasers and folders:\n\n   \\[\n   15 \\times 58 + 18 \\times 57 = 870 + 1026 = 1896 \\text{ rupees}\n   \\]\n\n2. Calculate the total bill before the discount:\n\n   \\[\n   \\text{Total bill: } 1896 \\text{ rupees}\n   \\]\n\n3. Calculate the discount:\n\n   \\[\n   \\text{Discount} = 18",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 15 erasers at 58 rupees each and 18 folders at 57 rupees each. The shop takes 25% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 78,
+   "completion": "Let's calculate Asha's total cost first.\n\n1. Calculate the cost of the erasers:\n   - She buys 15 erasers.\n   - Each eraser costs 58 rupees.\n   - Total cost of erasers = 15 erasers * 58 rupees/eraser = 870 rupees.\n\n2. Calculate the cost of the folders:\n   - She buys 18 folders.\n   - Each folder costs 57 rupees.\n   - Total cost of folders = 18 folders * 57 rupees/folder = 1026 rupees.\n\n3. Calculate the total purchase:\n   - Total purchase = Cost of erasers + Cost of folders = 870 rupees + 1026 rupees = 1896 rupees.\n\n4. Calculate the final amount after discount:\n   - The shop offers 25% off.\n   - Discounted cost of purchase = 25% of 1896 rupees.\n   - Discounted cost = 25/100 * 1896 rupees = 474 rupees.\n\n5. Calculate the change:\n   - Asha pays with 1500 rupees.\n   - Change received = Amount paid - Discounted cost\n   - Change = 1500 rupees - 474 rupees = 1026 ru",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 16 bottles at 25 rupees each and 15 markers at 32 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 208,
+   "completion": "First, let's calculate the total cost of the purchases.\n\nFor the bottles:\nTotal cost of bottles = Number of bottles \u00d7 Price of each bottle\nTotal cost of bottles = 16 \u00d7 25\nTotal cost of bottles = 400 rupees\n\nFor the markers:\nTotal cost of markers = Number of markers \u00d7 Price of each marker\nTotal cost of markers = 15 \u00d7 32\nTotal cost of markers = 480 rupees\n\nNow, let's add up the total cost of both items:\nTotal cost = (Total cost of bottles) + (Total cost of markers)\nTotal cost = 400 + 480\nTotal cost = 880 rupees\n\nNext, we need to calculate the total cost after a 10% discount:\nDiscounted total cost = Total cost \u00d7 (1 - Discount rate)\nDiscounted total cost = 880 \u00d7 (1 - 0.10)\nDiscounted total cost = 880 \u00d7 0.90\nDiscounted total cost = 792 rupees\n\nFinally, let's calculate the change Asha receives:\nChange = Amount paid - Discounted total cost\nChange = 1000 - 792\nChange = 208 rupees\n\nTherefore, the amount of change Asha receives is 208 rupees.",
+   "reward": 0.0,
+   "tokens": 289,
+   "truncated": false
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 16 bottles at 25 rupees each and 15 markers at 32 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 208,
+   "completion": "First, let's calculate the total cost without the discount:\n\nCost of 16 bottles at 25 rupees each:\n\\[ 16 \\times 25 = 400 \\text{ rupees} \\]\n\nCost of 15 markers at 32 rupees each:\n\\[ 15 \\times 32 = 480 \\text{ rupees} \\]\n\nTotal cost before discount:\n\\[ 400 + 480 = 880 \\text{ rupees} \\]\n\nSince the shop takes a 10% discount, her \"final\" cost is:\n\\[ 880 \\times (1 - 0.10) = 880 \\times 0.90 = 792 \\text{ rupees} \\]\n\nNow, let's calculate the amount she pays:\n\\[ 1000 \\text{ rupees} - 792 \\text{ rupees} = 208 \\text{ rupees} \\]\n\nTherefore, the final amount she pays is 208 rupees.\n<answer> 208 </answer>",
+   "reward": 1.0,
+   "tokens": 243,
+   "truncated": false
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 16 bottles at 25 rupees each and 15 markers at 32 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 208,
+   "completion": "To determine the change Asha gets, we need to follow these steps:\n\n1. Calculate the total cost of the bottles.\n2. Calculate the total cost of the markers.\n3. Add the total costs of the bottles and markers to get the overall total cost.\n4. Calculate the amount paid by Asha after the discount.\n5. Subtract the amount paid from the overall total cost to get the change.\n\n**Step 1: Calculate the total cost of the bottles.**\nThe cost of bottles is 16 bottles at 25 rupees each.\n\\[ 16 \\times 25 = 400 \\text{ rupees} \\]\n\n**Step 2: Calculate the total cost of the markers.**\nThe cost of markers is 15 markers at 32 rupees each.\n\\[ 15 \\times 32 = 480 \\text{ rupees} \\]\n\n**Step 3: Add the total costs of the bottles and markers to get the overall total cost.**\n\\[ 400 + 480 = 880 \\text{ rupees} \\]\n\n**Step 4: Calculate the amount paid by Asha after the discount.**\nThe shop takes 10% off the total bill. The discount amount is \\( 0.10 \\times 880 = 88 \\text{ rupees} \\).\n\\[ 880 - 88 =",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 16 bottles at 25 rupees each and 15 markers at 32 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 208,
+   "completion": "Step 1: Calculate the total cost without the discount.\n16 bottles at 25 rupees each = 16 * 25 = 400 rupees\n15 markers at 32 rupees each = 15 * 32 = 480 rupees\nTotal without discount = 400 + 480 = 880 rupees\n\nStep 2: Apply the 10% discount.\nDiscount amount = 880 * 10% = 88 rupees\nTotal cost after discount = 880 - 88 = 792 rupees\n\nStep 3: Calculate the amount Asha pays.\nAsha pays with 1000 rupees.\nChange = 1000 - 792 = 208 rupees\n\nSo, the final answer is 208 rupees.",
+   "reward": 0.0,
+   "tokens": 194,
+   "truncated": false
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 25 bottles at 36 rupees each and 23 pens at 25 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 320,
+   "completion": "Step 1: Calculate the total cost of the bottles.\nTotal cost of bottles = 25 bottles * 36 rupees/bottle = 900 rupees\n\nStep 2: Calculate the total cost of the pens.\nTotal cost of pens = 23 pens * 25 rupees/pen = 575 rupees\n\nStep 3: Calculate the total amount Asha spent before applying the discount.\nTotal amount spent = Total cost of bottles + Total cost of pens = 900 rupees + 575 rupees = 1475 rupees\n\nStep 4: Calculate the discount both for the bottles and the pens.\nDiscount for bottles = (36 rupees/bottle / 100) * 25 bottles = 0.36 * 25 = 9 rupees\n\nDiscount for pens = (25 rupees/pen / 100) * 23 pens = 0.25 * 23 = 5.75 rupees\n\nStep 5: Calculate the total amount Asha paid after applying the discount.\nTotal amount paid = Total amount spent - Total discount = 1475 rupees - (9 rupees + 5.75 rupees) = 1475 rupees - 14.75 rupees = 1450.25 rupees\n\nFinal amount:",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 25 bottles at 36 rupees each and 23 pens at 25 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 320,
+   "completion": "To calculate the change Asha should receive, follow these steps:\n\n1. **Calculate the total cost of the bottles:**\n   - Number of bottles = 25\n   - Cost per bottle = 36 rupees\n   - Total cost for bottles: \\( 25 \\times 36 \\) rupees\n\n   First, perform the multiplication:\n   \\[\n   25 \\times 36 = 900 \\text{ rupees}\n   \\]\n\n   Then, add the continued cost for the pens:\n   \\[\n   \\text{Total cost} = 900 + 23 \\times 25\n   \\]\n\n   Calculate the cost for the pens:\n   \\[\n   23 \\times 25 = 575 \\text{ rupees}\n   \\]\n\n   Now add the bottles:\n   \\[\n   \\text{Total cost} = 900 + 575 = 1475 \\text{ rupees}\n   \\]\n\n2. **Calculate the discount:**\n   - The shop takes a 20% discount on the total bill.\n   - Reduction amount = 20% of 1475 rupees\n   \\[\n   \\text{Discount} = 0.20 \\times 1475 = 295 \\text{ rupees}\n   \\]\n\n3. **Calculate the total amount",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 25 bottles at 36 rupees each and 23 pens at 25 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 320,
+   "completion": "To determine the change Asha gets, we'll follow these steps:\n\n1. **Calculate the total cost of liquid items:**\n   - 25 bottles at 36 rupees each:\n     \\[\n     25 \\times 36 = 900 \\text{ rupees}\n     \\]\n   - 23 pens at 25 rupees each:\n     \\[\n     23 \\times 25 = 575 \\text{ rupees}\n     \\]\n   - Total cost of liquids:\n     \\[\n     900 + 575 = 1,475 \\text{ rupees}\n     \\]\n\n2. **Calculate the total cost before discount:**\n   - Total cost of all items:\n     \\[\n     1,475 + 900 = 2,375 \\text{ rupees}\n     \\]\n\n3. **Find the discount amount:**\n   - The shop is taking a 20% discount:\n     \\[\n     20\\% \\text{ of } 2,375 = 0.20 \\times 2,375 = 475 \\text{ rupees}\n     \\]\n\n4. **Calculate the final bill after discount:**\n   - Original total cost before discount is 2,375 rupees:\n     \\[\n     2,375",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 25 bottles at 36 rupees each and 23 pens at 25 rupees each. The shop takes 20% off the total bill. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 320,
+   "completion": "To determine the change Asha receives, we need to follow these steps:\n\n1. Calculate the total cost of the bottles.\n2. Calculate the total cost of the pens.\n3. Calculate the total bill before any discount.\n4. Apply the 20% discount.\n5. Subtract the discounted bill from the given amount.\n\n**Step 1: Calculate the total cost of the bottles.**\n\nAsha buys 25 bottles at 36 rupees each.\n\\[ 25 \\text{ bottles} \\times 36 \\text{ rupees/bottle} = 900 \\text{ rupees} \\]\n\n**Step 2: Calculate the total cost of the pens.**\n\nAsha buys 23 pens at 25 rupees each.\n\\[ 23 \\text{ pens} \\times 25 \\text{ rupees/pen} = 575 \\text{ rupees} \\]\n\n**Step 3: Calculate the total bill before the discount.**\n\n\\[ 900 \\text{ rupees (bottles)} + 575 \\text{ rupees (pens)} = 1475 \\text{ rupees} \\]\n\n**Step 4: Apply the 20% discount.**\n\nTo find the discount amount, we need to calculate 20% of 1475 rupees.\n\\[ 1475 \\text{ rupees}",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 erasers at 49 rupees each and 17 markers at 23 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 163,
+   "completion": "Step 1: Calculate the total cost of the items before discount.\nTotal cost = 11 erasers \u00d7 49 rupees/eraser + 17 markers \u00d7 23 rupees/markmarker\nTotal cost = 539 rupees + 391 rupees\nTotal cost = 930 rupees\n\nStep 2: Apply the 10% discount.\nDiscount = 10% of total cost\nDiscount = 10/100 \u00d7 930 rupees\nDiscount = 93 rupees\n\nStep 3: Calculate the final bill after discount.\nFinal bill = Total cost - Discount\nFinal bill = 930 rupees - 93 rupees\nFinal bill = 837 rupees\n\nStep 4: Calculate the change Asha should receive.\nChange = Amount paid - Final bill\nChange = 1000 rupees - 837 rupees\nChange = 163 rupees\n\nTherefore, the final answer is 163 Russian rubles.",
+   "reward": 0.0,
+   "tokens": 225,
+   "truncated": false
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 erasers at 49 rupees each and 17 markers at 23 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 163,
+   "completion": "First, let's calculate the initial total cost of the items Asha bought. She buys 11 erasers at 49 rupees each and 17 markers at 23 rupees each. We can then apply the 10% discount to the total cost to find out how much she pays.\n\nTo determine how much change she receives, we subtract the total cost after the discount from her remaining money.\n\nLet's break it down:\n\n1. Total cost calculation:\n\\[ \\text{Total cost} = (11 \\times 49) + (17 \\times 23) \\]\n\n2. Discount calculation:\n\\[ \\text{Discount} = \\text{Total cost} \\times 10\\% \\]\n\n3. Final amount after discount:\n\\[ \\text{Final amount} = \\text{Total cost} - \\text{Discount} \\]\n\n4. Change received:\n\\[ \\text{Change} = \\text{Final amount} - 1000 \\]\n\nLet me calculate the initial total cost of the items:\n\n\\[ \\text{Total cost} = (11 \\times 49) + (17 \\times 23) \\]\n\\[ \\text{Total cost} = 539 + 391 \\]\n\\[ \\text{Total cost} = 930 \\]\n\nNext, let's calculate the discount amount:\n\n\\[ \\text{Discount} = 9",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 erasers at 49 rupees each and 17 markers at 23 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 163,
+   "completion": "First, let's calculate the total cost of the items Asha bought:\n\n11 erasers at 49 rupees each = 11 * 49 = 539 rupees\n17 markers at 23 rupees each = 17 * 23 = 391 rupees\n\nTotal cost = 539 + 391 = 930 rupees\n\nNext, let's calculate the 10% discount:\n\n10% of 930 = 0.10 * 930 = 93 rupees\n\nAfter applying the discount, the total bill becomes:\n\n930 - 93 = 837 rupees\n\nNow, let's subtract the bill from the amount I gave her:\n\n1000 - 837 = 163 rupees\n\nSo, the change she gets back is 163 rupees.",
+   "reward": 0.0,
+   "tokens": 198,
+   "truncated": false
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 erasers at 49 rupees each and 17 markers at 23 rupees each. The shop takes 10% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 163,
+   "completion": "First, let's calculate the total cost of the items Asha wants to buy before the discount:\n\n- Cost of erasers: 11 * 49 = 539 rupees\n- Cost of markers: 17 * 23 = 391 rupees\n\nTotal cost: 539 + 391 = 930 rupees\n\nNext, let's calculate the discount amount:\n\n10% of 930 = 0.10 * 930 = 93 rupees\n\nNow, let's calculate the total cost after the discount:\n\n930 - 93 = 837 rupees\n\nFinally, let's calculate the change Asha will receive after paying with 1000 rupees:\n\n1000 - 837 = 163 rupees\n\nSo, the change Asha gets is 163 rupees.",
+   "reward": 0.0,
+   "tokens": 198,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 16 pens at 39 rupees each and 18 erasers at 32 rupees each. The shop takes 25% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 100,
+   "completion": "First, let's calculate the total cost of the pens and erasers that Asha bought:\n\n- 16 pens at 39 rupees each = 16 \u00d7 39 = 624 rupees\n- 18 erasers at 32 rupees each = 18 \u00d7 32 = 576 rupees\n\nTotal cost of pens and erasers = 624 + 576 = 1200 rupees\n\nSince the shop takes 25% off the total bill, we need to calculate what 25% of 1200 is and subtract it from the total bill:\n\n25% of 1200 = 0.25 \u00d7 1200 = 300 rupees\n\nThis is the amount Asha receives as refund (for paying 25% off):\n\n300 rupees\n\nAsha paid with 1000 rupees, so the change she gets back is:\n\n1000 - 300 = 700 rupees\n\nTherefore, the final answer is: <answer>700</answer>",
+   "reward": 0.0,
+   "tokens": 246,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 16 pens at 39 rupees each and 18 erasers at 32 rupees each. The shop takes 25% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 100,
+   "completion": "First, let's calculate the total cost of the pens and erasers:\n\n16 pens at 39 rupees each:\n\\( 16 \\times 39 = 624 \\) rupees\n\n18 erasers at 32 rupees each:\n\\( 18 \\times 32 = 576 \\) rupees\n\nTotal cost:\n\\( 624 + 576 = 1200 \\) rupees\n\nNow, we calculate the discount:\n\\( 25\\% \\) off the total bill is:\n\\( 0.25 \\times 1200 = 300 \\) rupees\n\nSubtract the discount from the total bill:\n\\( 1200 - 300 = 900 \\) rupees\n\nFinally, she pays with 1000 rupees and gets:\n\\( 1000 - 900 = 100 \\) rupees\n\nTherefore, the final answer is 100.",
+   "reward": 0.0,
+   "tokens": 222,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 16 pens at 39 rupees each and 18 erasers at 32 rupees each. The shop takes 25% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 100,
+   "completion": "To determine how much change Asha receives, we need to perform the following steps:\n\n1. **Calculate the total cost of pens:**\n   - 16 pens at 39 rupees each.\n   \\[\n   16 \\times 39 = 624 \\text{ rupees}\n   \\]\n\n2. **Calculate the total cost of erasers:**\n   - 18 erasers at 32 rupees each.\n   \\[\n   18 \\times 32 = 576 \\text{ rupees}\n   \\]\n\n3. **Calculate the total cost of pens and erasers before discount:**\n   \\[\n   624 \\text{ rupees} + 576 \\text{ rupees} = 1100 \\text{ rupees}\n   \\]\n\n4. **Apply the 25% discount:**\n   - The discount amount is 25% of 1100 rupees.\n   \\[\n   0.25 \\times 1100 = 275 \\text{ rupees}\n   \\]\n\n5. **Calculate the total cost after discount:**\n   \\[\n   1100 \\text{ rupees} - 275 \\text{ rupees} = 825 \\text{ rupees}\n   \\]\n\n6. **Calculate the change she receives:**\n  ",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 16 pens at 39 rupees each and 18 erasers at 32 rupees each. The shop takes 25% off the total bill. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 100,
+   "completion": "First, let's calculate the total cost of the pens first.\n\nTotal cost of pens:\n\\[ 16 \\times 39 = 624 \\text{ rupees} \\]\n\nNext, let's calculate the total cost of the erasers.\n\nTotal cost of erasers:\n\\[ 18 \\times 32 = 576 \\text{ rupees} \\]\n\nNow, let's find the total bill before any discount.\n\nTotal bill before discount:\n\\[ 624 + 576 = 1200 \\]\n\nSince the shop takes a 25% discount:\n\nDiscount amount:\n\\[ 0.25 \\times 1200 = 300 \\text{ rupees} \\]\n\nSubtract the discount from the original total bill to find the final amount.\n\nFinal amount after discount:\n\\[ 1200 - 300 = 900 \\text{ rupees} \\]\n\nNow, we subtract the amount Asha paid (1000 rupees) from the final amount.\n\nChange Asha gets:\n\\[ 1000 - 900 = 100 \\text{ rupees} \\]\n\nSo, the change Asha gets is \\(\\boxed{100}\\) rupees.",
+   "reward": 0.0,
+   "tokens": 272,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 20 folders at 52 rupees each and 28 stickers at 30 rupees each. The shop takes 20% off the total bill. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 496,
+   "completion": "To solve this problem step-by-step:\n\n1. Calculate the total cost of the folders:\n   -\u4ef7\u683c\u4e3a52\u5143\u768420\u4e2a\u6587\u4ef6\u677f\u7684\u603b\u8d39\u7528 = $20 * 52 = 1040\u5143\n\n2. Calculate the total cost of the stickers:\n   -\u4ef7\u683c\u4e3a30\u5143\u768428\u9762\u7528\u4e8e\u5b8c\u6210\u4efb\u52a1\u7684\u9762\u971c\u7684\u603b\u8d39\u7528 = $28 * 30 = 840\u5143\n\n3. Add the two costs together to get the total bill before the discount:\n   -\u8868\u9762\u4e0a\u7684\u603b\u8d39\u7528 = \u9644\u4ef6\u677f\u8d39\u7528 + \u6253\u5305\u8d39\u7528 = 1040 + 840 = 1880\u5143\n\n4. Since the shop takes away 20% of the total bill:\n   - 20% of 1880\u5143 = 0.20 * 1880 = 376\u5143\n\n5. Subtract the discount amount from the total bill to get the net bill:\n   - \u51fa\u552e\u4ef7\u683c - \u4f18\u60e0\u91d1\u989d = 1880 - 376 = 1504\u5143\n\n6. Finally, determine the change she gets:\n   -\u53d8\u5316\u00f7\u5355\u4eba\u91d1\u989d = 2000 - 1504 = 496\u5143\n\nTherefore, the change she gets is:\n- <answer>496</answer>",
+   "reward": 1.0,
+   "tokens": 294,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 20 folders at 52 rupees each and 28 stickers at 30 rupees each. The shop takes 20% off the total bill. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 496,
+   "completion": "To calculate the change Asha gets, we need to compute the total cost before the discount and the discount itself, then subtract the discounted total from the amount she paid.\n\nFirst, let's calculate the total cost of the folders before the discount:\n\\[ 20 \\text{ folders} \\times 52 \\text{ rupees/folder} = 1040 \\text{ rupees} \\]\n\nNext, let's calculate the total cost of the stickers before the discount:\n\\[ 28 \\text{ stickers} \\times 30 \\text{ rupees/sticker} = 840 \\text{ rupees} \\]\n\nNow, let's add these two totals to get the general cost per folder and sticker:\n\\[ 1040 \\text{ rupees} + 840 \\text{ rupees} = 1880 \\text{ rupees} \\]\n\nSince Asha buys 20 folders, the total cost before discount is:\n\\[ 1880 \\text{ rupees/folder} \\times 20 \\text{ folders} = 37600 \\text{ rupees} \\]\n\nNow, since she is taking a 20% discount, the discount amount is:\n\\[ 37600 \\text{ rupees} \\times 20\\% = 37600 \\text{ rupees} \\times 0",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 20 folders at 52 rupees each and 28 stickers at 30 rupees each. The shop takes 20% off the total bill. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 496,
+   "completion": "First, let's calculate the total cost of the folders first, including the 20% discount.\n\nCost of folders = 20 folders * 52 rupees/folder = 1040 rupees\nDiscounted cost of folders = 1040 rupees * (1 - 0.20) = 1040 rupees * 0.80 = 832 rupees\n\nNext, we calculate the total cost of the stickers.\n\nCost of stickers = 28 stickers * 30 rupees/sticker = 840 rupees\n\nNow, we add up the total cost of the folders and stickers.\n\nTotal cost = 832 rupees (folders) + 840 rupees (stickers) = 1672 rupees\n\nThe shop offers a 20% discount, so we need to calculate how much Asha needs to pay after the discount.\n\nDiscounted total cost = 1672 rupees * (1 - 0.20) = 1672 rupees * 0.80 = 1345.60 rupees\n\nNow we can calculate the change she receives.\n\nChange = 2000 rupees - 1345.60 rupees = 654.40 rupees\n\nTherefore, the answer is 654.40.",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 20 folders at 52 rupees each and 28 stickers at 30 rupees each. The shop takes 20% off the total bill. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 496,
+   "completion": "First, let's calculate the total cost of the folders and the stickers:\n\n1. Cost of folders:\n   \\(20 \\text{ folders} \\times 52 \\text{ rupees/folder} = 1040 \\text{ rupees}\\)\n\n2. Cost of stickers:\n   \\(28 \\text{ stickers} \\times 30 \\text{ rupees/sticker} = 840 \\text{ rupees}\\)\n\nNext, we add these two amounts to get the total cost:\n   \\(1040 \\text{ rupees} + 840 \\text{ rupees} = 1880 \\text{ rupees}\\)\n\nNow, we calculate the discount:\n   Discount = 20% of the total cost\n      = \\(20\\%\\ \\times 1880 \\text{ rupees}\\)\n      = \\(0.20 \\times 1880 \\text{ rupees}\\)\n      = \\(376 \\text{ rupees}\\)\n\nSubtract the discount from the total cost:\n   Remaining price = \\(1880 \\text{ rupees} - 376 \\text{ rupees}\\)\n   Remaining price = \\(1504 \\text{ rupees}\\)\n\nFinally, calculate the change Asha receives:\n   Change = \\(2000 \\text{ rupees} - 1504",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  }
+ ]
+}

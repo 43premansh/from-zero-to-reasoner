@@ -1,0 +1,378 @@
+{
+ "task": "task_shopping.py",
+ "level": 2,
+ "n": 50,
+ "k": 4,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "accuracy": 0.135,
+ "mean_reward": 0.135,
+ "groups_all_wrong": 0.52,
+ "groups_all_right": 0.0,
+ "groups_mixed": 0.48,
+ "mean_tokens": 216.475,
+ "truncated": 0.2,
+ "samples": [
+  {
+   "problem": 0,
+   "question": "Asha buys 28 notebooks at 41 rupees each and 19 pencils at 15 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "To solve this problem, we need to:\n1. Calculate the total cost of the notebooks.\n2. Calculate the total cost of the pencils.\n3. Add these two amounts together to get the total cost.\n4. Subtract the total cost from the amount Asha paid to find the change.\n\nLet's do the calculations step by step:\n\n1. **Cost of notebooks:**\n   -\u6570\u91cf\uff08quantity\uff09: 28 notebooks\n   -\u6bcf\u4ef6\u7684\u4ef7\u683c\uff08price\uff09\uff1a41 rupees\n   -\u603b\u6210\u672c\uff08total cost\uff09= \u4ef7\u683c\uff08\u4ef7\u683c\uff09 \u00d7 \u6570\u91cf\uff08quantity\uff09\n   -\u603b\u6210\u672c = 41 \u00d7 28 = 496 rupees\n\n2. **Cost of pencils:**\n   -\u6570\u91cf\uff08quantity\uff09: 19 pencils\n   -\u6bcf\u4ef6\u7684\u4ef7\u683c\uff08price\uff09\uff1a15 rupees\n   -\u603b\u6210\u672c\uff08total cost\uff09= \u4ef7\u683c\uff08\u4ef7\u683c\uff09 \u00d7 \u6570\u91cf\uff08quantity\uff09\n   -\u603b\u6210\u672c = 15 \u00d7 19 = 285 rupees\n\n3. **Total cost:**\n   -\u603b\u6210\u672c\u662f\u6bcf\u4e2a\u90e8\u5206\u7684\u4ef7\u683c\u4e58\u4ee5\u6570\u91cf\uff1a496 + 285 = 781 rupees\n\n4. **Change:**\n   -\u6253\u5b57\u7684\u662f1500 rupees\n   -\u603b\u6210\u672c1500 rupees - \u73b0\u91d1\u5145\u503c\uff081500 \u2013 781\uff09= 71",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 0,
+   "question": "Asha buys 28 notebooks at 41 rupees each and 19 pencils at 15 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "First, let's calculate the total cost of the notebooks:\n28 notebooks * 41 rupees/notebook = 1,148 rupees\n\nNext, let's calculate the total cost of the pencils:\n19 pencils * 15 rupees/pencil = 285 rupees\n\nNow, let's add the total cost of the notebooks and pencils:\n1,148 rupees + 285 rupees = 1,433 rupees\n\nAsha paid with 1,500 rupees, so to find the change, we subtract her total payment from the total cost:\n1,500 rupees - 1,433 rupees = 67 rupees\n\nTherefore, the change that Asha gets is 67 rupees.",
+   "reward": 0.0,
+   "tokens": 171,
+   "truncated": false
+  },
+  {
+   "problem": 0,
+   "question": "Asha buys 28 notebooks at 41 rupees each and 19 pencils at 15 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "First, let's calculate the total cost of the notebooks:\n\\[ 28 \\times 41 = 1148 \\text{ rupees} \\]\n\nNext, let's calculate the total cost of the pencils:\n\\[ 19 \\times 15 = 285 \\text{ rupees} \\]\n\nNow, let's calculate the total amount spent by adding the costs of the notebooks and pencils:\n\\[ 1148 + 285 = 1433 \\text{ rupees} \\]\n\nAsha paid with 1500 rupees. Therefore, the change she receives is:\n\\[ 1500 - 1433 = 67 \\text{ rupees} \\]\n\nSo, the final answer is:\n\\[ \\boxed{67} \\]",
+   "reward": 0.0,
+   "tokens": 174,
+   "truncated": false
+  },
+  {
+   "problem": 0,
+   "question": "Asha buys 28 notebooks at 41 rupees each and 19 pencils at 15 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "To find out the change Asha receives, we need to calculate the total cost of the notebooks and pencils she bought, and then subtract this from the 1500 rupees she paid.\n\n1. First, calculate the total cost of the notebooks:\n   - Asha buys 28 notebooks at 41 rupees each.\n   - Cost of notebooks = \\( 28 \\times 41 \\) rupees.\n   - Total cost = \\( 28 \\times 41 \\) rupees.\n\n2. Next, calculate the total cost of the pencils:\n   - Asha buys 19 pencils at 15 rupees each.\n   - Cost of pencils = \\( 19 \\times 15 \\) rupees.\n\n3. Sum the total costs from notebooks and pencils:\n   - Total cost of notebooks = \\( 28 \\times 41 \\) rupees.\n   - Total cost of pencils = \\( 19 \\times 15 \\) rupees.\n   - Total cost = \\( 28 \\times 41 + 19 \\times 15 \\) rupees.\n\n4. Divide the total cost by the amount Asha paid (1500 rupees) to get the change.\n   - Change = \\( \\frac{28 \\times 41 + 19 \\times 15}{1500} \\) rupees.\n\n5.",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 23 folders at 21 rupees each and 27 markers at 47 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 248,
+   "completion": "First, let's calculate the total cost of the folders. \nThe cost of 23 folders at 21 rupees each is 23 * 21 = 483 rupees. \nNow, let's calculate the total cost of the markers. \nThe cost of 27 markers at 47 rupees each is 27 * 47 = 1269 rupees. \nNow, let's add the two amounts to get the total cost. \nTotal cost = cost of folders + cost of markers \nTotal cost = 483 + 1269 = 1752 rupees. \nNow, let's subtract the total cost from Asha's initial payment to find the change. \nChange = initial payment - total cost \nChange = 2000 - 1752 = 248 rupees. \nTherefore, the answer is 248.",
+   "reward": 0.0,
+   "tokens": 199,
+   "truncated": false
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 23 folders at 21 rupees each and 27 markers at 47 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 248,
+   "completion": "To calculate the change, follow these steps:\n\n1. Calculate the total cost of the folders:\n   (23 folders \u00d7 21 rupees per folder) = 483\n   Total cost of folders = 483\n\n2. Calculate the total cost of the markers:\n   (27 markers \u00d7 47 rupees per marker) = 1269\n   Total cost of markers = 1269\n\n3. Calculate the total cost of all items:\n   Total cost = Total cost of folders + Total cost of markers\n             = 483 + 1269\n             = 1752\n\n4. Calculate the change she receives:\n   Total payment \u2212 Total cost\n              = 2000 - 1752\n              = 248 <answer>248</answer>",
+   "reward": 1.0,
+   "tokens": 183,
+   "truncated": false
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 23 folders at 21 rupees each and 27 markers at 47 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 248,
+   "completion": "First, we find the total cost of the folders:\n\n23 folders * 21 rupees/folder = 483 rupees\n\nThen, we find the total cost of the markers:\n\n27 markers * 47 rupees/markers = 1269 rupees\n\nNext, we add these two amounts together to find the total purchase:\n\n483 rupees + 1269 rupees = 1752 rupees\n\nShe pays with 2000 rupees, so we subtract this from the total cost:\n\n1752 rupees - 2000 rupees = -248 rupees\n\nSince we cannot receive a negative amount of change, Asha does not receive any change. The final answer is: \n\n<answer>0</answer>",
+   "reward": 0.0,
+   "tokens": 171,
+   "truncated": false
+  },
+  {
+   "problem": 1,
+   "question": "Asha buys 23 folders at 21 rupees each and 27 markers at 47 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 248,
+   "completion": "First, let's calculate the total cost of the folders:\n\n- Asha buys 23 folders at 21 rupees each. Therefore, the cost of the folders is \\(23 \\times 21 = 483\\) rupees.\n\nNext, let's calculate the total cost of the markers:\n\n- Asha buys 27 markers at 47 rupees each. Therefore, the cost of the markers is \\(27 \\times 47 = 1269\\) rupees.\n\nNow, we can find the total cost of both items by adding the cost of the folders and the cost of the markers:\n\n- Total cost = Cost of folders + Cost of markers = \\(483 + 1269 = 1752\\) rupees.\n\nNext, we subtract the total cost from the amount Asha paid to find the change:\n\n- Change = Amount paid - Total cost = \\(2000 - 1752 = 248\\) rupees.\n\nTherefore, the change Asha gets is 248 rupees.",
+   "reward": 0.0,
+   "tokens": 227,
+   "truncated": false
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 25 markers at 45 rupees each and 18 folders at 24 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 443,
+   "completion": "To calculate the change Asha gets, we first need to find the total cost of her purchases. We sum the cost of the markers and the cost of the folders:\n\nCost of markers = 25 \u00d7 45 = 1125 rupees\nCost of folders = 18 \u00d7 24 = 432 rupees\n\nTotal cost = 1125 + 432 = 1557 rupees\n\nNow, we subtract the total cost from the amount she paid:\n\nAmount paid = 2000 rupees\n\nChange = 2000 - 1557 = 443 rupees\n\nTherefore, the amount of change he gets is 443 rupees. The final answer is <answer>443</answer>.",
+   "reward": 1.0,
+   "tokens": 170,
+   "truncated": false
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 25 markers at 45 rupees each and 18 folders at 24 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 443,
+   "completion": "First, let's calculate the total cost of the markers and folders:\n\nCost of markers = 25 \u00d7 45 rupees = 1125 rupees\nCost of folders = 18 \u00d7 24 rupees = 432 rupees\n\nTotal cost = Cost of markers + Cost of folders = 1125 rupees + 432 rupees = 1557 rupees\n\nNow, let's calculate the change she gets back:\n\nMoney paid - Total cost = 2000 rupees - 1557 rupees = 443 rupees\n\nTherefore, the final answer is 443 rupees.",
+   "reward": 0.0,
+   "tokens": 145,
+   "truncated": false
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 25 markers at 45 rupees each and 18 folders at 24 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 443,
+   "completion": "Let's solve this problem step by step:\n\n1. **Calculate the total cost of the markers:**\n   - The number of markers Asha bought: 25\n   - Cost of each marker: 45 rupees\n   - Total cost of markers = 25 * 45 rupees = 1125 rupees\n\n2. **Calculate the total cost of the folders:**\n   - The number of folders Asha bought: 18\n   - Cost of each folder: 24 rupees\n   - Total cost of folders = 18 * 24 rupees = 432 rupees\n\n3. **Calculate the total cost of all items:**\n   - Total cost = Total cost of markers + Total cost of folders = 1125 rupees + 432 rupees = 1557 rupees\n\n4. **Calculate the change Asha gets:**\n   - Asha paid with 2000 rupees\n   - Total change = Asha's paid money - Total cost = 2000 - 1557 rupees = 443 rupees\n\nTherefore, the amount of change Asha gets is 443 rupees.",
+   "reward": 0.0,
+   "tokens": 264,
+   "truncated": false
+  },
+  {
+   "problem": 2,
+   "question": "Asha buys 25 markers at 45 rupees each and 18 folders at 24 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 443,
+   "completion": "To determine the amount of change Asha receives, we need to follow these steps:\n\n1. **Calculate the total cost of the markers:**\n   - Asha buys 25 markers, each costing 45 rupees.\n   - Total cost of markers: \\( 25 \\times 45 \\)\n\n   \\[\n   25 \\times 45 = 1125 \\text{ rupees}\n   \\]\n\n2. **Calculate the total cost of the folders:**\n   - Asha buys 18 folders, each costing 24 rupees.\n   - Total cost of folders: \\( 18 \\times 24 \\)\n\n   \\[\n   18 \\times 24 = 432 \\text{ rupees}\n   \\]\n\n3. **Calculate the total cost of all items:**\n   - Sum the costs of the markers and the folders.\n\n   \\[\n   1125 + 432 = 1557 \\text{ rupees}\n   \\]\n\n4. **Calculate the change Asha receives:**\n   - She pays with 2000 rupees.\n   - Change amount: \\( 2000 - 1557 \\)\n\n   \\[\n   2000 - 1557 = 443 \\text{ rupees}\n   \\]\n\nTherefore, the amount of change Asha receives",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 20 notebooks at 18 rupees each and 20 bottles at 29 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 60,
+   "completion": "To determine the change Asha receives, we need to follow these steps:\n\n1. Calculate the total cost of the notebooks.\n2. Calculate the total cost of the bottles.\n3. Sum the two total costs to get the combined cost of all items.\n4. Subtract the total combined cost from the amount paid by Asha to find the change.\n\nFirst, calculate the total cost of the notebooks:\n\\[\n\\text{Quantity of notebooks} = 20\n\\]\n\\[\n\\text{Price per notebook} = 18 \\text{ rupees}\n\\]\n\\[\n\\text{Total cost of notebooks} = 20 \\times 18 = 360 \\text{ rupees}\n\\]\n\nNext, calculate the total cost of the bottles:\n\\[\n\\text{Quantity of bottles} = 20\n\\]\n\\[\n\\text{Price per bottle} = 29 \\text{ rupees}\n\\]\n\\[\n\\text{Total cost of bottles} = 20 \\times 29 = 580 \\text{ rupees}\n\\]\n\nNow, sum the two total costs:\n\\[\n\\text{Total cost} = \\text{Total cost of notebooks} + \\text{Total cost of bottles} = 360 + 580 = 940 \\text{ rupees}\n\\]\n\nFinally, calculate the change:\n\\[\n\\text{Amount paid} =",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 20 notebooks at 18 rupees each and 20 bottles at 29 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 60,
+   "completion": "Let's break this down step by step:\n\n1. Calculate the cost of the notebooks:\n   - Asha buys 20 notebooks at 18 rupees each.\n   - Cost of notebooks = 20 x 18 = 360 rupees\n\n2. Calculate the cost of the bottles:\n   - Asha buys 20 bottles at 29 rupees each.\n   - Cost of bottles = 20 x 29 = 580 rupees\n\n3. Calculate the total cost of everything:\n   - Total cost = Cost of notebooks + Cost of bottles\n   - Total cost = 360 + 580 = 940 rupees\n\n4. Calculate the change she receives:\n   - She pays with 1000 rupees.\n   - Change = 1000 - 940 = 60 rupees\n\nTherefore, the final answer is:\n- Asha gets 60 rupees in change.",
+   "reward": 0.0,
+   "tokens": 209,
+   "truncated": false
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 20 notebooks at 18 rupees each and 20 bottles at 29 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 60,
+   "completion": "First, let's calculate the total cost of the notebooks:\n\n- Number of notebooks: 20\n- Price per notebook: 18 rupees\n\\[\n\\text{Total cost of notebooks} = 20 \\times 18 = 360 \\text{ rupees}\n\\]\n\nNext, let's calculate the total cost of the bottles:\n\n- Number of bottles: 20\n- Price per bottle: 29 rupees\n\\[\n\\text{Total cost of bottles} = 20 \\times 29 = 580 \\text{ rupees}\n\\]\n\nNow, let's find the total cost of both items:\n\n\\[\n\\text{Total cost} = \\text{Total cost of notebooks} + \\text{Total cost of bottles} = 360 + 580 = 940 \\text{ rupees}\n\\]\n\nAsha pays 1000 rupees:\n\n\\[\n\\text{Change} = \\text{Money paid} - \\text{Total cost} = 1000 - 940 = 60 \\text{ rupees}\n\\]\n\nFinally, we can confirm this calculation by printing the final answer:\n<answer>60</answer>",
+   "reward": 1.0,
+   "tokens": 266,
+   "truncated": false
+  },
+  {
+   "problem": 3,
+   "question": "Asha buys 20 notebooks at 18 rupees each and 20 bottles at 29 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 60,
+   "completion": "First, let's calculate the total cost of the notebooks:\n- Number of notebooks: 20\n- Price per notebook: 18 rupees\n- Total cost of notebooks: \\( 20 \\times 18 = 360 \\) rupees\n\nNext, let's calculate the total cost of the bottles:\n- Number of bottles: 20\n- Price per bottle: 29 rupees\n- Total cost of bottles: \\( 20 \\times 29 = 580 \\) rupees\n\nNow, let's find the total amount Asha spent:\n- Total amount spent: \\( 360 + 580 = 940 \\) rupees\n\nFinally, let's find the change she received:\n- Amount paid: 1000 rupees\n- Change received: \\( 1000 - 940 = 60 \\) rupees\n\nTherefore, the final answer is: <answer>60</answer>",
+   "reward": 1.0,
+   "tokens": 213,
+   "truncated": false
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 28 markers at 50 rupees each and 24 folders at 26 rupees each. She pays with 2500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 476,
+   "completion": "First, let's calculate the cost of the markers.\n \nAsha buys 28 markers at 50 rupees each, so the total cost for the markers is:\n28 x 50 = 1400 rupees\n\nNext, let's calculate the cost of the folders.\n \nAsha buys 24 folders at 26 rupees each, so the total cost for the folders is:\n24 x 26 = 624 rupees\n\nNow, we can calculate the total cost of the purchase by adding the cost of the markers and the cost of the folders:\n1400 + 624 = 2024 rupees\n\nAsha pays with 2500 rupees, so we subtract this from the total cost to find out how much change she receives:\n2500 - 2024 = 476 rupees\n\nTherefore, the final answer is 476 rupees.",
+   "reward": 0.0,
+   "tokens": 205,
+   "truncated": false
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 28 markers at 50 rupees each and 24 folders at 26 rupees each. She pays with 2500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 476,
+   "completion": "First, let's calculate the total cost of the markers:\n- Asha buys 28 markers at 50 rupees each.\n- Total cost of markers = 28 * 50 = 1400 rupees\n\nNext, let's calculate the total cost of the folders:\n- Asha buys 24 folders at 26 rupees each.\n- Total cost of folders = 24 * 26 = 624 rupees\n\nNow, let's find the total cost of everything:\n- Total cost = Total cost of markers + Total cost of folders\n- Total cost = 1400 + 624 = 2024 rupees\n\nFinally, let's calculate the change Asha receives:\n- Change = Initial payment - Total cost\n- Change = 2500 - 2024 = 476 rupees\n\nSo, the final answer is 476 rupees.",
+   "reward": 0.0,
+   "tokens": 203,
+   "truncated": false
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 28 markers at 50 rupees each and 24 folders at 26 rupees each. She pays with 2500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 476,
+   "completion": "First, let's calculate the total cost of the markers:\n\\[\n\\text{Total cost of markers} = 28 \\times 50 = 1400 \\text{ rupees}\n\\]\n\nNext, let's calculate the total cost of the folders:\n\\[\n\\text{Total cost of folders} = 24 \\times 26 = 624 \\text{ rupees}\n\\]\n\nNow, let's add these to find the total cost of all items:\n\\[\n\\text{Total cost} = 1400 + 624 = 2024 \\text{ rupees}\n\\]\n\nAsha pays with 2500 rupees. To find out how much change she gets back, we subtract the total cost from the amount she paid:\n\\[\n\\text{Change} = 2500 - 2024 = 476 \\text{ rupees}\n\\]\n\nTherefore, the final answer is:\n<answer>476</answer>",
+   "reward": 1.0,
+   "tokens": 219,
+   "truncated": false
+  },
+  {
+   "problem": 4,
+   "question": "Asha buys 28 markers at 50 rupees each and 24 folders at 26 rupees each. She pays with 2500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 476,
+   "completion": "Let's calculate Asha's total cost step by step:\n\n1. **Cost of markers:**\n   - She buys 28 markers at 50 rupees each.\n   - Total cost for markers: \\( 28 \\times 50 = 1400 \\) rupees.\n\n2. **Cost of folders:**\n   - She buys 24 folders at 26 rupees each.\n   - Total cost for folders: \\( 24 \\times 26 = 624 \\) rupees.\n\n3. **Total cost:**\n   - Summing up the cost of markers and folders: \n     \\[\n     1400 + 624 = 2024\n     \\]\n   - It seems there was a mistake in problem interpretation as the total cost after calculation is indeed 2024 rupees, which doesn't make sense for an arithmetic operation.\n\nRevisiting the original information & ensuring accurate calculations:\n- Total cost should ideally be:\n  - Markers: \\( 26 \\times 28 = 728 \\) rupees.\n  - Folders: \\( 26 \\times 24 = 624 \\) rupees.\n  - Total: \\( 728 + 624 = 1352 \\) rupees.\n\nSarah initially paid with 2500 rupees and should receive back",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 19 folders at 57 rupees each and 21 pens at 40 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 77,
+   "completion": "First, let's calculate the total cost of the folders and pens Asha buys:\n\n- Cost of folders: \\( 19 \\, \\text{folders} \\times 57 \\, \\text{rupees/folder} = 1083 \\, \\text{rupees} \\)\n- Cost of pens: \\( 21 \\, \\text{pens} \\times 40 \\, \\text{rupees/pens} = 840 \\, \\text{rupees} \\)\n\nNow, add the total cost of the folders and pens:\n\n- Total cost: \\( 1083 \\, \\text{rupees} + 840 \\, \\text{rupees} = 1923 \\, \\text{rupees} \\)\n\nNext, we need to determine how many rupees of change Asha gets:\n\n- Amount given: \\( 2000 \\, \\text{rupees} \\)\n- Change received: \\( 2000 \\, \\text{rupees} - 1923 \\, \\text{rupees} = 77 \\, \\text{rupees} \\)\n\nTherefore, if Asha pays with 2000 rupees and buys 19 folders costing 57 rupees and 21 pens costing 40 rupees each, she will receive 77 rupees of",
+   "reward": 0.0,
+   "tokens": 300,
+   "truncated": true
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 19 folders at 57 rupees each and 21 pens at 40 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 77,
+   "completion": "First, let's calculate the total cost of the folders and pens Asha bought:\n- The cost of 19 folders at 57 rupees each is 19 * 57 = 1083 rupees.\n- The cost of 21 pens at 40 rupees each is 21 * 40 = 840 rupees.\nSo, the total cost of the items is 1083 + 840 = 1923 rupees.\n\nNext, we subtract this total from the amount Asha paid to find the amount of change she receives:\n- Asha paid 2000 rupees.\n- The change she receives is 2000 - 1923 = 77 rupees.\n\nTherefore, the answer is 77 rupees.",
+   "reward": 0.0,
+   "tokens": 177,
+   "truncated": false
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 19 folders at 57 rupees each and 21 pens at 40 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 77,
+   "completion": "To determine the change Asha receives, we need to follow these steps:\n\n1. Calculate the total cost of the folders.\n2. Calculate the total cost of the pens.\n3. Add the total costs of the folders and pens to get the overall cost.\n4. Subtract the overall cost from the amount Asha paid to find the change.\n\nLet's start with the folders:\n\n1. Total cost of the folders:\n   \\[\n   19 \\text{ folders} \\times 57 \\text{ rupees/folder} = 1163 \\text{ rupees}\n   \\]\n\n2. Total cost of the pens:\n   \\[\n   21 \\text{ pens} \\times 40 \\text{ rupees/pen} = 840 \\text{ rupees}\n   \\]\n\n3. Total cost of the folders and pens:\n   \\[\n   1163 \\text{ rupees} + 840 \\text{ rupees} = 1903 \\text{ rupees}\n   \\]\n\n4. Change from the amount Asha paid:\n   \\[\n   2000 \\text{ rupees} - 1903 \\text{ rupees} = 97 \\text{ rupees}\n   \\]\n\nSo, the final answer is:\n\\[\n\\boxed{97}\n\\]",
+   "reward": 0.0,
+   "tokens": 290,
+   "truncated": false
+  },
+  {
+   "problem": 5,
+   "question": "Asha buys 19 folders at 57 rupees each and 21 pens at 40 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 77,
+   "completion": "Step 1: Calculate the total cost of the folders.\n19 folders * 57 rupees/folder = 1,183 rupees\n\nStep 2: Calculate the total cost of the pens.\n21 pens * 40 rupees/pen = 840 rupees\n\nStep 3: Calculate the total cost of all items.\n1,183 rupees + 840 rupees = 2,023 rupees\n\nStep 4: Calculate the change Asha receives.\n2000 rupees - 2,023 rupees = -123 rupees\n\nThe amount of change is negative since she spends more than she pays. Therefore, the final answer is 123.",
+   "reward": 0.0,
+   "tokens": 160,
+   "truncated": false
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 11 markers at 21 rupees each and 27 folders at 26 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "To calculate the change Asha gets from her 1000 rupees, we first need to determine the total cost of the items she purchased.\n\nThe cost for 11 markers at 21 rupees each is:\n\\( 11 \\times 21 = 231 \\) rupees.\n\nThe cost for 27 folders at 26 rupees each is:\n\\( 27 \\times 26 = 684 \\) rupees.\n\nNow, add the two sums together to get the total cost:\n\\( 231 + 684 = 915 \\) rupees.\n\nSince Asha paid 1000 rupees, she will receive the remaining change:\n\\( 1000 - 915 = 85 \\) rupees.\n\nSo, the change Asha gets is 85 rupees.",
+   "reward": 0.0,
+   "tokens": 188,
+   "truncated": false
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 11 markers at 21 rupees each and 27 folders at 26 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "To calculate the change Asha receives, we need to first find the total cost of the items she bought. We can do this by multiplying the number of items and the cost per item by their respective quantities.\n\nFor the markers:\n- The cost of 11 markers is 11 * 21 rupees.\n\nFor the folders:\n- The cost of 27 folders is 27 * 26 rupees.\n\nNext, we sum the costs of the markers and folders to get the total cost. Then, we subtract the total cost from the amount Asha paid to find the change:\n\n<answer>The change Asha receives is:\n\n(11 * 21) + (27 * 26)\n\nSubtract the total of Asha's payment (1000) from this which gives you the amount of change.</answer>",
+   "reward": 0.0,
+   "tokens": 177,
+   "truncated": false
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 11 markers at 21 rupees each and 27 folders at 26 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "To determine the change Asha gets, we'll follow these steps:\n\n1. **Calculate the total cost of the markers:**\n   Asha buys 11 markers at 21 rupees each.\n   \\[\n   11 \\text{ markers} \\times 21 \\text{ rupees/marker} = 231 \\text{ rupees}\n   \\]\n\n2. **Calculate the total cost of the folders:**\n   Asha buys 27 folders at 26 rupees each.\n   \\[\n   27 \\text{ folders} \\times 26 \\text{ rupees/folder} = 702 \\text{ rupees}\n   \\]\n\n3. **Calculate the total amount spent:**\n   Add the cost of the markers and folders.\n   \\[\n   231 \\text{ rupees} + 702 \\text{ rupees} = 933 \\text{ rupees}\n   \\]\n\n4. **Calculate the change Asha gets:**\n   Asha pays with 1000 rupees.\n   \\[\n   1000 \\text{ rupees} - 933 \\text{ rupees} = 67 \\text{ rupees}\n   \\]\n\nThus, the amount of change Asha gets is $\\boxed{67 \\text{ rupees}}$.",
+   "reward": 0.0,
+   "tokens": 293,
+   "truncated": false
+  },
+  {
+   "problem": 6,
+   "question": "Asha buys 11 markers at 21 rupees each and 27 folders at 26 rupees each. She pays with 1000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 67,
+   "completion": "To determine the change Asha receives, we need to follow these steps:\n\n1. Calculate the total cost of the markers.\n2. Calculate the total cost of the folders.\n3. Add the costs of the markers and folders to find the total amount spent.\n4. Subtract the total amount spent from the amount Asha paid.\n\nLet's do this step by step.\n\n1. Calculate the cost of the markers:\n   - Asha bought 11 markers at 21 rupees each.\n   - The total cost of the markers is: \\(11 \\times 21 = 231\\) rupees.\n\n2. Calculate the cost of the folders:\n   - Asha bought 27 folders at 26 rupees each.\n   - The total cost of the folders is: \\(27 \\times 26 = 702\\) rupees.\n\n3. Add the costs of the markers and folders:\n   - Total amount spent: \\(231 + 702 = 933\\) rupees.\n\n4. Subtract the total amount spent from the amount Asha paid:\n   - Amount Asha paid: 1000 rupees.\n   - Change received: \\(1000 - 933 = 67\\) rupees.\n\nTherefore, the amount of change Asha receives is \\(\\boxed{67}\\) rupees.",
+   "reward": 0.0,
+   "tokens": 289,
+   "truncated": false
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 folders at 30 rupees each and 29 stickers at 50 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 220,
+   "completion": "Step 1: Calculate the total cost of the folders.\n11 folders * 30 rupees/folder = 330 rupees\n\nStep 2: Calculate the total cost of the stickers.\n29 stickers * 50 rupees/sticker = 1450 rupees\n\nStep 3: Calculate the total cost of all the items.\n330 rupees + 1450 rupees = 1780 rupees\n\nStep 4: Calculate the change Asha gets.\n2000 rupees - 1780 rupees = 220 rupees\n\nTherefore, the final answer is: 220.",
+   "reward": 0.0,
+   "tokens": 144,
+   "truncated": false
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 folders at 30 rupees each and 29 stickers at 50 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 220,
+   "completion": "First, calculate the total cost of the folders:\n- Asha buys 11 folders at 30 rupees each, so the cost of the folders is \\(11 \\times 30 = 330\\) rupees.\n- She pays with 2000 rupees. Therefore, the change she receives is:\n  \\[\n  2000 - 330 = 1670 \\text{ rupees}\n  \\]\n\nSo, the final answer is:\n<answer>1670</answer>",
+   "reward": 0.0,
+   "tokens": 117,
+   "truncated": false
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 folders at 30 rupees each and 29 stickers at 50 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 220,
+   "completion": "First, let's calculate the total cost of the folders and the stickers:\n\nCost of 11 folders at 30 rupees each:\n\\( 11 \\times 30 = 330 \\) rupees\n\nCost of 29 stickers at 50 rupees each:\n\\( 29 \\times 50 = 1450 \\) rupees\n\nNow, let's add these costs together to find the total amount Asha spent:\n\\( 330 + 1450 = 1780 \\) rupees\n\nNext, we subtract the total cost of the items from the amount Asha paid:\n\\( 2000 - 1780 = 220 \\) rupees\n\nTherefore, the change Asha gets back is **220 rupees**.",
+   "reward": 0.0,
+   "tokens": 178,
+   "truncated": false
+  },
+  {
+   "problem": 7,
+   "question": "Asha buys 11 folders at 30 rupees each and 29 stickers at 50 rupees each. She pays with 2000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 220,
+   "completion": "First, let's calculate the total cost of the folders:\n11 folders * 30 rupees per folder = 330 rupees\n\nNext, let's calculate the total cost of the stickers:\n29 stickers * 50 rupees per sticker = 1450 rupees\n\nNow, let's add the costs of the folders and stickers to find the total amount paid:\n330 rupees + 1450 rupees = 1780 rupees\n\nFinally, let's calculate the change she gets:\n2000 rupees - 1780 rupees = 220 rupees\n\nTherefore, Asha gets 220 rupees in change.",
+   "reward": 0.0,
+   "tokens": 151,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 29 bottles at 42 rupees each and 25 pens at 54 rupees each. She pays with 3000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 432,
+   "completion": "First, let's calculate the total cost of the bottles and pens:\n\nBottles cost: 29 bottles * 42 rupees/bottle = 1218 rupees\n\nPens cost: 25 pens * 54 rupees/pen = 1350 rupees\n\nNow, let's add the costs together:\nTotal cost = 1218 rupees + 1350 rupees = 2568 rupees\n\nAsha paid 3000 rupees, so we can find out the change by subtracting the total cost from her payment:\n\nChange = 3000 rupees - 2568 rupees = 432 rupees\n\nTherefore, the final answer is 432.",
+   "reward": 0.0,
+   "tokens": 166,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 29 bottles at 42 rupees each and 25 pens at 54 rupees each. She pays with 3000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 432,
+   "completion": "First, let's calculate the total cost of the bottles and pens:\n\nCost of bottles = 29 bottles * 42 rupees/bottle\nCost of pens = 25 pens * 54 rupees/pen\n\nTotal cost = (29 * 42) + (25 * 54)\n\nNow, we subtract the total cost from the amount Asha paid to find the change:\n\nChange = 3000 rupees - Total cost\n\nLet's do the math:\n\n1. Calculate the cost of bottles:\n29 bottles * 42 rupees/bottle = 12,18 rupees\n\n2. Calculate the cost of pens:\n25 pens * 54 rupees/pen = 1350 rupees\n\n3. Calculate the total cost:\n12,18 rupees + 13,50 rupees = 25,68 rupees\n\n4. Calculate the change:\n3000 rupees - 25,68 rupees = 732 rupees\n\nSo, the change Asha gets is 732 rupees.",
+   "reward": 0.0,
+   "tokens": 240,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 29 bottles at 42 rupees each and 25 pens at 54 rupees each. She pays with 3000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 432,
+   "completion": "To determine how much change Asha receives, we need to perform the following steps:\n\n1. Calculate the total cost of the bottles.\n2. Calculate the total cost of the pens.\n3. Find the sum of the cost of the bottles and the pens.\n4. Subtract this sum from the amount Asha paid to get the change.\n\nFirst, let's calculate the total cost of the bottles:\n\\[ 29 \\text{ bottles} \\times 42 \\text{ rupees/bottle} = 1218 \\text{ rupees} \\]\n\nNext, let's calculate the total cost of the pens:\n\\[ 25 \\text{ pens} \\times 54 \\text{ rupees/pen} = 1350 \\text{ rupees} \\]\n\nNow, we find the sum of the cost of the bottles and the pens:\n\\[ 1218 \\text{ rupees} + 1350 \\text{ rupees} = 2568 \\text{ rupees} \\]\n\nFinally, we subtract this sum from the amount Asha paid to find the change:\n\\[ 3000 \\text{ rupees} - 2568 \\text{ rupees} = 432 \\text{ rupees} \\]\n\nTherefore, the amount of change Asha gets is:\n\\[ \\boxed{432} \\]",
+   "reward": 0.0,
+   "tokens": 294,
+   "truncated": false
+  },
+  {
+   "problem": 8,
+   "question": "Asha buys 29 bottles at 42 rupees each and 25 pens at 54 rupees each. She pays with 3000 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 432,
+   "completion": "First, calculate the total cost for the bottles:\n\u6a58\u5b50\u74f6 (42 rupees each) x 29\u74f6 = 4908 rupees\n\nNext, calculate the total cost for the pens:\n\u6328\u7f94\u5b50 (54 rupees each) x 25\u7b14 = 1350 rupees\n\nNow add the total costs of bottles and pens to find the greenery:\n4908 rupees + 1350 rupees = 6258 rupees\n\nFinally, subtract the total cost of greenery from the amount she paid to find the change:\n3000 rupees - 6258 rupees = -3258 rupees\n\nThus, the final answer is -3258 rupees, which means Asha pays $3258 more than she spends.",
+   "reward": 0.0,
+   "tokens": 178,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 14 stickers at 44 rupees each and 17 folders at 33 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 323,
+   "completion": "To find out how much change Asha gets, we need to follow these steps:\n\n1. Calculate the total cost of the stickers.\n2. Calculate the total cost of the folders.\n3. Sum the two amounts to get the total cost.\n4. Subtract the total cost from the amount Asha paid (1500 rupees).\n\nLet's go through each step:\n\n1. The cost of the stickers:\n\\[ 14 \\text{ stickers} \\times 44 \\text{ rupees/stickers} = 616 \\text{ rupees} \\]\n\n2. The cost of the folders:\n\\[ 17 \\text{ folders} \\times 33 \\text{ rupees/folder} = 561 \\text{ rupees} \\]\n\n3. The total cost:\n\\[ 616 \\text{ rupees} + 561 \\text{ rupees} = 1177 \\text{ rupees} \\]\n\n4. The change:\n\\[ 1500 \\text{ rupees} - 1177 \\text{ rupees} = 323 \\text{ rupees} \\]\n\nSo, the answer is:\n<answer>323</answer>",
+   "reward": 1.0,
+   "tokens": 263,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 14 stickers at 44 rupees each and 17 folders at 33 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 323,
+   "completion": "To calculate the change Asha gets, we first need to find the total cost of all the items she bought. \n\nSelling price of stickers = 14 \u00d7 44 = 616 rupees\nSelling price of folders = 17 \u00d7 33 = 561 rupees\nTotal selling price = 616 + 561 = 1177 rupees\n\nAsha paid with 1500 rupees:\nCharge = 1500 - 1177 = 323 rupees\n\nThe amount of change Asha gets is:\n<hanswer>323</hanswer>",
+   "reward": 0.0,
+   "tokens": 141,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 14 stickers at 44 rupees each and 17 folders at 33 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 323,
+   "completion": "First, let's calculate the total cost of the stickers.\n- Number of stickers: 14\n- Cost per sticker: 44 rupees\n- Total cost of stickers: 14 * 44 rupees\n\nNext, let's calculate the total cost of the folders.\n- Number of folders: 17\n- Cost per folder: 33 rupees\n- Total cost of folders: 17 * 33 rupees\n\nNow, let's add the total costs of the stickers and folders to find the total cost Asha spends.\nTotal cost (in rupees): 14 * 44 + 17 * 33\nTotal cost (in rupees): 656 + 561\nTotal cost (in rupees): 1217\n\nFinally, let's subtract the total cost from the amount Asha paid to find how much change she gets.\nChange: 1500 - 1217 = 283\n\nTherefore, the final amount of change that Asha gets is $283.",
+   "reward": 0.0,
+   "tokens": 230,
+   "truncated": false
+  },
+  {
+   "problem": 9,
+   "question": "Asha buys 14 stickers at 44 rupees each and 17 folders at 33 rupees each. She pays with 1500 rupees. How many rupees of change does she get? Show your working, then write the final number inside <answer></answer> tags.",
+   "answer": 323,
+   "completion": "First, let's calculate the cost of the stickers:\n<answer>\n14 * 44 = 1104 rupees\n</answer>\n\nNext, let's calculate the cost of the folders:\n<answer>\n17 * 33 = 561 rupees\n</answer>\n\nNow we can find the total cost of both items:\n<answer>\n1104 + 561 = 1665 rupees\n</answer>\n\nFinally, we subtract the total cost from the amount Asha paid to get the change:\n<answer>\n1500 - 1665 = -165 rupees (this is a loss, not change)\n</answer>",
+   "reward": 0.0,
+   "tokens": 149,
+   "truncated": false
+  }
+ ]
+}
